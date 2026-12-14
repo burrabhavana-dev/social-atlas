@@ -1,0 +1,7130 @@
+[
+  {
+    "iso3": "AFG",
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "coordinates": [
+      65,
+      33
+    ],
+    "bounds": [
+      [
+        60.485742,
+        29.391943
+      ],
+      [
+        74.891309,
+        38.456396
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "AF",
+    "population": "38.0 Million",
+    "area": "652,230 km²",
+    "gdp": "$19.3 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "currency": "Afghan afghani (؋)"
+  },
+  {
+    "iso3": "ALB",
+    "name": "Albania",
+    "capital": "Tirana",
+    "coordinates": [
+      20,
+      41
+    ],
+    "bounds": [
+      [
+        19.280664,
+        39.653516
+      ],
+      [
+        21.031055,
+        42.647949
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "AL",
+    "population": "2.9 Million",
+    "area": "28,748 km²",
+    "gdp": "$15.3 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Albanian"
+    ],
+    "currency": "Albanian lek (L)"
+  },
+  {
+    "iso3": "DZA",
+    "name": "Algeria",
+    "capital": "Algiers",
+    "coordinates": [
+      3,
+      28
+    ],
+    "bounds": [
+      [
+        -8.68335,
+        18.986621
+      ],
+      [
+        11.967871,
+        37.092383
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "DZ",
+    "population": "43.1 Million",
+    "area": "2,381,741 km²",
+    "gdp": "$171.1 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Algerian dinar (د.ج)"
+  },
+  {
+    "iso3": "AND",
+    "name": "Andorra",
+    "capital": "Andorra la Vella",
+    "coordinates": [
+      1.5,
+      42.5
+    ],
+    "bounds": [
+      [
+        1.414844,
+        42.434473
+      ],
+      [
+        1.740234,
+        42.642725
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "AD",
+    "population": "77K",
+    "area": "468 km²",
+    "gdp": "$3.2 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Catalan"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "AGO",
+    "name": "Angola",
+    "capital": "Luanda",
+    "coordinates": [
+      18.5,
+      -12.5
+    ],
+    "bounds": [
+      [
+        11.743066,
+        -18.019727
+      ],
+      [
+        24.04668,
+        -4.428906
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "AO",
+    "population": "31.8 Million",
+    "area": "1,246,700 km²",
+    "gdp": "$88.8 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "Angolan kwanza (Kz)"
+  },
+  {
+    "iso3": "ATG",
+    "name": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "coordinates": [
+      -61.8,
+      17.05
+    ],
+    "bounds": [
+      [
+        -61.887109,
+        16.997168
+      ],
+      [
+        -61.686035,
+        17.714062
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "AG",
+    "population": "97K",
+    "area": "442 km²",
+    "gdp": "$1.7 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Eastern Caribbean dollar ($)"
+  },
+  {
+    "iso3": "ARG",
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "coordinates": [
+      -64,
+      -34
+    ],
+    "bounds": [
+      [
+        -73.57627,
+        -55.032129
+      ],
+      [
+        -53.668555,
+        -21.802539
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "AR",
+    "population": "44.9 Million",
+    "area": "2,780,400 km²",
+    "gdp": "$445.4 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currency": "Argentine peso ($)"
+  },
+  {
+    "iso3": "ARM",
+    "name": "Armenia",
+    "capital": "Yerevan",
+    "coordinates": [
+      45,
+      40
+    ],
+    "bounds": [
+      [
+        43.439453,
+        38.869043
+      ],
+      [
+        46.584766,
+        41.290967
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "AM",
+    "population": "3.0 Million",
+    "area": "29,743 km²",
+    "gdp": "$13.7 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Armenian"
+    ],
+    "currency": "Armenian dram (֏)"
+  },
+  {
+    "iso3": "AUS",
+    "name": "Australia",
+    "capital": "Canberra",
+    "coordinates": [
+      133,
+      -27
+    ],
+    "bounds": [
+      [
+        112.908203,
+        -54.749219
+      ],
+      [
+        158.958887,
+        -10.051758
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "AU",
+    "population": "25.4 Million",
+    "area": "7,692,024 km²",
+    "gdp": "$1.40 Trillion",
+    "utcOffset": "UTC+09:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "AUT",
+    "name": "Austria",
+    "capital": "Vienna",
+    "coordinates": [
+      13.33333333,
+      47.33333333
+    ],
+    "bounds": [
+      [
+        9.524023,
+        46.399707
+      ],
+      [
+        17.147363,
+        49.001123
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "AT",
+    "population": "8.9 Million",
+    "area": "83,871 km²",
+    "gdp": "$445.1 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Austro-Bavarian German"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "AZE",
+    "name": "Azerbaijan",
+    "capital": "Baku",
+    "coordinates": [
+      47.5,
+      40.5
+    ],
+    "bounds": [
+      [
+        44.768262,
+        38.39873
+      ],
+      [
+        50.365918,
+        41.890967
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "AZ",
+    "population": "10.0 Million",
+    "area": "86,600 km²",
+    "gdp": "$48.0 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "currency": "Azerbaijani manat (₼)"
+  },
+  {
+    "iso3": "BHS",
+    "name": "Bahamas",
+    "capital": "Nassau",
+    "coordinates": [
+      -76,
+      24.25
+    ],
+    "bounds": [
+      [
+        -78.985645,
+        20.937402
+      ],
+      [
+        -72.747266,
+        26.940088
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "BS",
+    "population": "389K",
+    "area": "13,943 km²",
+    "gdp": "$13.6 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Bahamian dollar ($)"
+  },
+  {
+    "iso3": "BHR",
+    "name": "Bahrain",
+    "capital": "Manama",
+    "coordinates": [
+      50.55,
+      26
+    ],
+    "bounds": [
+      [
+        50.452441,
+        25.806787
+      ],
+      [
+        50.61748,
+        26.246436
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "BH",
+    "population": "1.6 Million",
+    "area": "765 km²",
+    "gdp": "$38.6 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Bahraini dinar (.د.ب)"
+  },
+  {
+    "iso3": "BGD",
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "coordinates": [
+      90,
+      24
+    ],
+    "bounds": [
+      [
+        88.023438,
+        20.79043
+      ],
+      [
+        92.631641,
+        26.571533
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "BD",
+    "population": "163.0 Million",
+    "area": "147,570 km²",
+    "gdp": "$302.6 Billion",
+    "utcOffset": "UTC+06:00",
+    "languages": [
+      "Bengali"
+    ],
+    "currency": "Bangladeshi taka (৳)"
+  },
+  {
+    "iso3": "BRB",
+    "name": "Barbados",
+    "capital": "Bridgetown",
+    "coordinates": [
+      -59.53333333,
+      13.16666666
+    ],
+    "bounds": [
+      [
+        -59.64668,
+        13.062207
+      ],
+      [
+        -59.427637,
+        13.317676
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "BB",
+    "population": "287K",
+    "area": "430 km²",
+    "gdp": "$5.2 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Barbadian dollar ($)"
+  },
+  {
+    "iso3": "BLR",
+    "name": "Belarus",
+    "capital": "Minsk",
+    "coordinates": [
+      28,
+      53
+    ],
+    "bounds": [
+      [
+        23.175098,
+        51.265039
+      ],
+      [
+        32.710254,
+        56.145801
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "BY",
+    "population": "9.5 Million",
+    "area": "207,600 km²",
+    "gdp": "$63.1 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Belarusian",
+      "Russian"
+    ],
+    "currency": "Belarusian ruble (Br)"
+  },
+  {
+    "iso3": "BEL",
+    "name": "Belgium",
+    "capital": "Brussels",
+    "coordinates": [
+      4,
+      50.83333333
+    ],
+    "bounds": [
+      [
+        2.524902,
+        49.510889
+      ],
+      [
+        6.364453,
+        51.491113
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "BE",
+    "population": "11.5 Million",
+    "area": "30,528 km²",
+    "gdp": "$533.1 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "BLZ",
+    "name": "Belize",
+    "capital": "Belmopan",
+    "coordinates": [
+      -88.75,
+      17.25
+    ],
+    "bounds": [
+      [
+        -89.2375,
+        15.888672
+      ],
+      [
+        -87.788623,
+        18.482324
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "BZ",
+    "population": "390K",
+    "area": "22,966 km²",
+    "gdp": "$1.9 Billion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "currency": "Belize dollar ($)"
+  },
+  {
+    "iso3": "BEN",
+    "name": "Benin",
+    "capital": "Porto-Novo",
+    "coordinates": [
+      2.25,
+      9.5
+    ],
+    "bounds": [
+      [
+        0.763379,
+        6.216797
+      ],
+      [
+        3.834473,
+        12.383838
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "BJ",
+    "population": "11.8 Million",
+    "area": "112,622 km²",
+    "gdp": "$14.4 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "BTN",
+    "name": "Bhutan",
+    "capital": "Thimphu",
+    "coordinates": [
+      90.5,
+      27.5
+    ],
+    "bounds": [
+      [
+        88.73877,
+        26.701563
+      ],
+      [
+        92.083398,
+        28.311182
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "BT",
+    "population": "763K",
+    "area": "38,394 km²",
+    "gdp": "$2.5 Billion",
+    "utcOffset": "UTC+06:00",
+    "languages": [
+      "Dzongkha"
+    ],
+    "currency": "Bhutanese ngultrum (Nu.)"
+  },
+  {
+    "iso3": "BOL",
+    "name": "Bolivia",
+    "capital": "Sucre",
+    "coordinates": [
+      -65,
+      -17
+    ],
+    "bounds": [
+      [
+        -69.645703,
+        -22.891699
+      ],
+      [
+        -57.495654,
+        -9.710449
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "BO",
+    "population": "11.5 Million",
+    "area": "1,098,581 km²",
+    "gdp": "$40.9 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "currency": "Bolivian boliviano (Bs.)"
+  },
+  {
+    "iso3": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "coordinates": [
+      18,
+      44
+    ],
+    "bounds": [
+      [
+        15.736621,
+        42.559717
+      ],
+      [
+        19.583789,
+        45.276562
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "BA",
+    "population": "3.3 Million",
+    "area": "51,209 km²",
+    "gdp": "$20.2 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "currency": "Bosnia and Herzegovina convertible mark (KM)"
+  },
+  {
+    "iso3": "BWA",
+    "name": "Botswana",
+    "capital": "Gaborone",
+    "coordinates": [
+      24,
+      -22
+    ],
+    "bounds": [
+      [
+        19.977344,
+        -26.854199
+      ],
+      [
+        29.364844,
+        -17.787598
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "BW",
+    "population": "2.3 Million",
+    "area": "582,000 km²",
+    "gdp": "$18.3 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "Tswana"
+    ],
+    "currency": "Botswana pula (P)"
+  },
+  {
+    "iso3": "BRA",
+    "name": "Brazil",
+    "capital": "Brasília",
+    "coordinates": [
+      -55,
+      -10
+    ],
+    "bounds": [
+      [
+        -74.002051,
+        -33.742188
+      ],
+      [
+        -34.805469,
+        5.257959
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "BR",
+    "population": "211.0 Million",
+    "area": "8,515,767 km²",
+    "gdp": "$1.84 Trillion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "Brazilian real (R$)"
+  },
+  {
+    "iso3": "BRN",
+    "name": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "coordinates": [
+      114.66666666,
+      4.5
+    ],
+    "bounds": [
+      [
+        114.063867,
+        4.023975
+      ],
+      [
+        115.326758,
+        5.022363
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "BN",
+    "population": "433K",
+    "area": "5,765 km²",
+    "gdp": "$13.5 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Malay"
+    ],
+    "currency": "Brunei dollar ($)"
+  },
+  {
+    "iso3": "BGR",
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "coordinates": [
+      25,
+      43
+    ],
+    "bounds": [
+      [
+        22.344043,
+        41.243555
+      ],
+      [
+        28.585352,
+        44.237793
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "BG",
+    "population": "7.0 Million",
+    "area": "110,879 km²",
+    "gdp": "$68.6 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Bulgarian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "BFA",
+    "name": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "coordinates": [
+      -2,
+      13
+    ],
+    "bounds": [
+      [
+        -5.523535,
+        9.424707
+      ],
+      [
+        2.38916,
+        15.077881
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "BF",
+    "population": "20.3 Million",
+    "area": "272,967 km²",
+    "gdp": "$16.0 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "BDI",
+    "name": "Burundi",
+    "capital": "Gitega",
+    "coordinates": [
+      30,
+      -3.5
+    ],
+    "bounds": [
+      [
+        29.01416,
+        -4.455859
+      ],
+      [
+        30.811426,
+        -2.312988
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "BI",
+    "population": "11.5 Million",
+    "area": "27,834 km²",
+    "gdp": "$3.0 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "French",
+      "Kirundi"
+    ],
+    "currency": "Burundian franc (Fr)"
+  },
+  {
+    "iso3": "KHM",
+    "name": "Cambodia",
+    "capital": "Phnom Penh",
+    "coordinates": [
+      105,
+      13
+    ],
+    "bounds": [
+      [
+        102.319727,
+        10.41123
+      ],
+      [
+        107.605469,
+        14.705078
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "KH",
+    "population": "16.5 Million",
+    "area": "181,035 km²",
+    "gdp": "$27.1 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Khmer"
+    ],
+    "currency": "Cambodian riel (៛)"
+  },
+  {
+    "iso3": "CMR",
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "coordinates": [
+      12,
+      6
+    ],
+    "bounds": [
+      [
+        8.532813,
+        1.676221
+      ],
+      [
+        16.183398,
+        13.078516
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "CM",
+    "population": "25.9 Million",
+    "area": "475,442 km²",
+    "gdp": "$39.0 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currency": "Central African CFA franc (Fr)"
+  },
+  {
+    "iso3": "CAN",
+    "name": "Canada",
+    "capital": "Ottawa",
+    "coordinates": [
+      -95,
+      60
+    ],
+    "bounds": [
+      [
+        -141.002148,
+        41.674854
+      ],
+      [
+        -52.653662,
+        83.116113
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "CA",
+    "population": "37.6 Million",
+    "area": "9,984,670 km²",
+    "gdp": "$1.74 Trillion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "English",
+      "French"
+    ],
+    "currency": "Canadian dollar ($)"
+  },
+  {
+    "iso3": "CPV",
+    "name": "Cape Verde",
+    "capital": "Praia",
+    "coordinates": [
+      -24,
+      16
+    ],
+    "bounds": [
+      [
+        -25.341553,
+        14.818213
+      ],
+      [
+        -22.681885,
+        17.193652
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "CV",
+    "population": "550K",
+    "area": "4,033 km²",
+    "gdp": "$2.0 Billion",
+    "utcOffset": "UTC-02:00",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "Cape Verdean escudo (Esc)"
+  },
+  {
+    "iso3": "CAF",
+    "name": "Central African Republic",
+    "capital": "Bangui",
+    "coordinates": [
+      21,
+      7
+    ],
+    "bounds": [
+      [
+        14.431152,
+        2.270068
+      ],
+      [
+        27.40332,
+        10.99624
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "CF",
+    "population": "4.7 Million",
+    "area": "622,984 km²",
+    "gdp": "$2.2 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "French",
+      "Sango"
+    ],
+    "currency": "Central African CFA franc (Fr)"
+  },
+  {
+    "iso3": "TCD",
+    "name": "Chad",
+    "capital": "N'Djamena",
+    "coordinates": [
+      19,
+      15
+    ],
+    "bounds": [
+      [
+        13.448242,
+        7.475293
+      ],
+      [
+        23.983398,
+        23.445215
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "TD",
+    "population": "15.9 Million",
+    "area": "1,284,000 km²",
+    "gdp": "$11.3 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currency": "Central African CFA franc (Fr)"
+  },
+  {
+    "iso3": "CHL",
+    "name": "Chile",
+    "capital": "Santiago",
+    "coordinates": [
+      -71,
+      -30
+    ],
+    "bounds": [
+      [
+        -109.434131,
+        -55.891699
+      ],
+      [
+        -66.435791,
+        -17.506055
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "CL",
+    "population": "19.0 Million",
+    "area": "756,102 km²",
+    "gdp": "$282.3 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Chilean peso ($)"
+  },
+  {
+    "iso3": "CHN",
+    "name": "China",
+    "capital": "Beijing",
+    "coordinates": [
+      105,
+      35
+    ],
+    "bounds": [
+      [
+        73.607324,
+        18.218262
+      ],
+      [
+        134.752344,
+        53.555615
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "CN",
+    "population": "1.40 Billion",
+    "area": "9,706,961 km²",
+    "gdp": "$14.34 Trillion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Chinese"
+    ],
+    "currency": "Chinese yuan (¥)"
+  },
+  {
+    "iso3": "COL",
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "coordinates": [
+      -72,
+      4
+    ],
+    "bounds": [
+      [
+        -79.025439,
+        -4.235938
+      ],
+      [
+        -66.876025,
+        12.434375
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "CO",
+    "population": "50.3 Million",
+    "area": "1,141,748 km²",
+    "gdp": "$323.6 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Colombian peso ($)"
+  },
+  {
+    "iso3": "COM",
+    "name": "Comoros",
+    "capital": "Moroni",
+    "coordinates": [
+      44.25,
+      -12.16666666
+    ],
+    "bounds": [
+      [
+        43.22666,
+        -12.368262
+      ],
+      [
+        44.526758,
+        -11.368457
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "KM",
+    "population": "851K",
+    "area": "1,862 km²",
+    "gdp": "$1.2 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "currency": "Comorian franc (Fr)"
+  },
+  {
+    "iso3": "COG",
+    "name": "Congo",
+    "capital": "Brazzaville",
+    "coordinates": [
+      15,
+      -1
+    ],
+    "bounds": [
+      [
+        11.130176,
+        -5.004297
+      ],
+      [
+        18.622168,
+        3.687305
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "CG",
+    "population": "5.4 Million",
+    "area": "342,000 km²",
+    "gdp": "$12.3 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "currency": "Central African CFA franc (Fr)"
+  },
+  {
+    "iso3": "CRI",
+    "name": "Costa Rica",
+    "capital": "San José",
+    "coordinates": [
+      -84,
+      10
+    ],
+    "bounds": [
+      [
+        -85.908008,
+        8.070654
+      ],
+      [
+        -82.563574,
+        11.189453
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "CR",
+    "population": "5.0 Million",
+    "area": "51,100 km²",
+    "gdp": "$61.8 Billion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Costa Rican colón (₡)"
+  },
+  {
+    "iso3": "HRV",
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "coordinates": [
+      15.5,
+      45.16666666
+    ],
+    "bounds": [
+      [
+        13.517188,
+        42.43291
+      ],
+      [
+        19.400977,
+        46.534619
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "HR",
+    "population": "4.1 Million",
+    "area": "56,594 km²",
+    "gdp": "$60.8 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Croatian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "CUB",
+    "name": "Cuba",
+    "capital": "Havana",
+    "coordinates": [
+      -80,
+      21.5
+    ],
+    "bounds": [
+      [
+        -84.887207,
+        19.855469
+      ],
+      [
+        -74.136816,
+        23.19043
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "CU",
+    "population": "11.3 Million",
+    "area": "109,884 km²",
+    "gdp": "$100.0 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Cuban peso ($)"
+  },
+  {
+    "iso3": "CYP",
+    "name": "Cyprus",
+    "capital": "Nicosia",
+    "coordinates": [
+      33,
+      35
+    ],
+    "bounds": [
+      [
+        32.300977,
+        34.56958
+      ],
+      [
+        34.050195,
+        35.182666
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "CY",
+    "population": "1.2 Million",
+    "area": "9,251 km²",
+    "gdp": "$24.9 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Greek",
+      "Turkish"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "CZE",
+    "name": "Czechia",
+    "capital": "Prague",
+    "coordinates": [
+      15.5,
+      49.75
+    ],
+    "bounds": [
+      [
+        12.089746,
+        48.576221
+      ],
+      [
+        18.832227,
+        51.037793
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "CZ",
+    "population": "10.7 Million",
+    "area": "78,865 km²",
+    "gdp": "$250.7 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Czech",
+      "Slovak"
+    ],
+    "currency": "Czech koruna (Kč)"
+  },
+  {
+    "iso3": "DNK",
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "coordinates": [
+      10,
+      56
+    ],
+    "bounds": [
+      [
+        8.121484,
+        54.628857
+      ],
+      [
+        15.137109,
+        57.736914
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "DK",
+    "population": "5.8 Million",
+    "area": "43,094 km²",
+    "gdp": "$350.1 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Danish"
+    ],
+    "currency": "Danish krone (kr)"
+  },
+  {
+    "iso3": "DJI",
+    "name": "Djibouti",
+    "capital": "Djibouti",
+    "coordinates": [
+      43,
+      11.5
+    ],
+    "bounds": [
+      [
+        41.764648,
+        10.941016
+      ],
+      [
+        43.409766,
+        12.708594
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "DJ",
+    "population": "974K",
+    "area": "23,200 km²",
+    "gdp": "$3.3 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currency": "Djiboutian franc (Fr)"
+  },
+  {
+    "iso3": "DMA",
+    "name": "Dominica",
+    "capital": "Roseau",
+    "coordinates": [
+      -61.33333333,
+      15.41666666
+    ],
+    "bounds": [
+      [
+        -61.481152,
+        15.227295
+      ],
+      [
+        -61.251074,
+        15.633105
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "DM",
+    "population": "72K",
+    "area": "751 km²",
+    "gdp": "$582 Million",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Eastern Caribbean dollar ($)"
+  },
+  {
+    "iso3": "DOM",
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "coordinates": [
+      -70.66666666,
+      19
+    ],
+    "bounds": [
+      [
+        -72.000391,
+        17.635596
+      ],
+      [
+        -68.33916,
+        19.913965
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "DO",
+    "population": "10.7 Million",
+    "area": "48,671 km²",
+    "gdp": "$88.9 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Dominican peso ($)"
+  },
+  {
+    "iso3": "COD",
+    "name": "DR Congo",
+    "capital": "Kinshasa",
+    "coordinates": [
+      25,
+      0
+    ],
+    "bounds": [
+      [
+        12.213672,
+        -13.453809
+      ],
+      [
+        31.274023,
+        5.312109
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "CD",
+    "population": "86.8 Million",
+    "area": "2,344,858 km²",
+    "gdp": "$50.4 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba"
+    ],
+    "currency": "Congolese franc (FC)"
+  },
+  {
+    "iso3": "ECU",
+    "name": "Ecuador",
+    "capital": "Quito",
+    "coordinates": [
+      -77.5,
+      -2
+    ],
+    "bounds": [
+      [
+        -91.65415,
+        -4.990625
+      ],
+      [
+        -75.249609,
+        1.455371
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "EC",
+    "population": "17.4 Million",
+    "area": "276,841 km²",
+    "gdp": "$107.4 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "United States dollar ($)"
+  },
+  {
+    "iso3": "EGY",
+    "name": "Egypt",
+    "capital": "Cairo",
+    "coordinates": [
+      30,
+      27
+    ],
+    "bounds": [
+      [
+        24.703223,
+        21.994873
+      ],
+      [
+        36.871387,
+        31.65498
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "EG",
+    "population": "100.4 Million",
+    "area": "1,002,450 km²",
+    "gdp": "$303.1 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Egyptian pound (£)"
+  },
+  {
+    "iso3": "SLV",
+    "name": "El Salvador",
+    "capital": "San Salvador",
+    "coordinates": [
+      -88.91666666,
+      13.83333333
+    ],
+    "bounds": [
+      [
+        -90.105908,
+        13.164014
+      ],
+      [
+        -87.715332,
+        14.431104
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "SV",
+    "population": "6.5 Million",
+    "area": "21,041 km²",
+    "gdp": "$27.0 Billion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "United States dollar ($)"
+  },
+  {
+    "iso3": "GNQ",
+    "name": "Equatorial Guinea",
+    "capital": "Ciudad de la Paz",
+    "coordinates": [
+      10,
+      2
+    ],
+    "bounds": [
+      [
+        8.434277,
+        0.960107
+      ],
+      [
+        11.335352,
+        3.758301
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "GQ",
+    "population": "1.4 Million",
+    "area": "28,051 km²",
+    "gdp": "$11.0 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "currency": "Central African CFA franc (Fr)"
+  },
+  {
+    "iso3": "ERI",
+    "name": "Eritrea",
+    "capital": "Asmara",
+    "coordinates": [
+      39,
+      15
+    ],
+    "bounds": [
+      [
+        36.426758,
+        12.376562
+      ],
+      [
+        43.116699,
+        18.005078
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ER",
+    "population": "6.1 Million",
+    "area": "117,600 km²",
+    "gdp": "$2.1 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "currency": "Eritrean nakfa (Nfk)"
+  },
+  {
+    "iso3": "EST",
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "coordinates": [
+      26,
+      59
+    ],
+    "bounds": [
+      [
+        21.854492,
+        57.525488
+      ],
+      [
+        28.151074,
+        59.639014
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "EE",
+    "population": "1.3 Million",
+    "area": "45,227 km²",
+    "gdp": "$31.5 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Estonian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "SWZ",
+    "name": "Eswatini",
+    "capital": "Lobamba",
+    "coordinates": [
+      31.5,
+      -26.5
+    ],
+    "bounds": [
+      [
+        30.7875,
+        -27.309961
+      ],
+      [
+        32.112891,
+        -25.742969
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SZ",
+    "population": "1.1 Million",
+    "area": "17,364 km²",
+    "gdp": "$4.5 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "Swazi"
+    ],
+    "currency": "Swazi lilangeni (L)"
+  },
+  {
+    "iso3": "ETH",
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "coordinates": [
+      38,
+      8
+    ],
+    "bounds": [
+      [
+        32.998926,
+        3.456104
+      ],
+      [
+        47.978223,
+        14.852295
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ET",
+    "population": "112.1 Million",
+    "area": "1,104,300 km²",
+    "gdp": "$95.9 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Amharic"
+    ],
+    "currency": "Ethiopian birr (Br)"
+  },
+  {
+    "iso3": "FJI",
+    "name": "Fiji",
+    "capital": "Suva",
+    "coordinates": [
+      175,
+      -18
+    ],
+    "continent": "Oceania",
+    "flagCode": "FJ",
+    "population": "890K",
+    "area": "18,272 km²",
+    "gdp": "$5.5 Billion",
+    "utcOffset": "UTC+12:00",
+    "languages": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "currency": "Fijian dollar ($)"
+  },
+  {
+    "iso3": "FIN",
+    "name": "Finland",
+    "capital": "Helsinki",
+    "coordinates": [
+      26,
+      64
+    ],
+    "bounds": [
+      [
+        20.622168,
+        59.816016
+      ],
+      [
+        31.536523,
+        70.064844
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "FI",
+    "population": "5.5 Million",
+    "area": "338,424 km²",
+    "gdp": "$269.3 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Finnish",
+      "Swedish"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "FRA",
+    "name": "France",
+    "capital": "Paris",
+    "coordinates": [
+      2,
+      46
+    ],
+    "bounds": [
+      [
+        -61.794092,
+        -21.369043
+      ],
+      [
+        55.839063,
+        51.097119
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "FR",
+    "population": "67.1 Million",
+    "area": "551,695 km²",
+    "gdp": "$2.72 Trillion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "GAB",
+    "name": "Gabon",
+    "capital": "Libreville",
+    "coordinates": [
+      11.75,
+      -1
+    ],
+    "bounds": [
+      [
+        8.703125,
+        -3.916309
+      ],
+      [
+        14.480566,
+        2.302197
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "GA",
+    "population": "2.2 Million",
+    "area": "267,668 km²",
+    "gdp": "$16.9 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Central African CFA franc (Fr)"
+  },
+  {
+    "iso3": "GMB",
+    "name": "Gambia",
+    "capital": "Banjul",
+    "coordinates": [
+      -16.56666666,
+      13.46666666
+    ],
+    "bounds": [
+      [
+        -16.824805,
+        13.06416
+      ],
+      [
+        -13.826709,
+        13.812109
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "GM",
+    "population": "2.3 Million",
+    "area": "10,689 km²",
+    "gdp": "$1.8 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "dalasi (D)"
+  },
+  {
+    "iso3": "GEO",
+    "name": "Georgia",
+    "capital": "Tbilisi",
+    "coordinates": [
+      43.5,
+      42
+    ],
+    "bounds": [
+      [
+        39.97832,
+        41.070215
+      ],
+      [
+        46.672559,
+        43.569775
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "GE",
+    "population": "3.7 Million",
+    "area": "69,700 km²",
+    "gdp": "$17.5 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Georgian"
+    ],
+    "currency": "lari (₾)"
+  },
+  {
+    "iso3": "DEU",
+    "name": "Germany",
+    "capital": "Berlin",
+    "coordinates": [
+      9,
+      51
+    ],
+    "bounds": [
+      [
+        5.85752,
+        47.278809
+      ],
+      [
+        15.016602,
+        55.05874
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "DE",
+    "population": "83.1 Million",
+    "area": "357,114 km²",
+    "gdp": "$3.86 Trillion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "German"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "GHA",
+    "name": "Ghana",
+    "capital": "Accra",
+    "coordinates": [
+      -2,
+      8
+    ],
+    "bounds": [
+      [
+        -3.243896,
+        4.762451
+      ],
+      [
+        1.187207,
+        11.166895
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "GH",
+    "population": "30.4 Million",
+    "area": "238,533 km²",
+    "gdp": "$67.0 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Ghanaian cedi (₵)"
+  },
+  {
+    "iso3": "GRC",
+    "name": "Greece",
+    "capital": "Athens",
+    "coordinates": [
+      22,
+      39
+    ],
+    "bounds": [
+      [
+        19.646484,
+        34.934473
+      ],
+      [
+        28.231836,
+        41.743799
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "GR",
+    "population": "10.7 Million",
+    "area": "131,990 km²",
+    "gdp": "$209.9 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Greek"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "GRD",
+    "name": "Grenada",
+    "capital": "St. George's",
+    "coordinates": [
+      -61.66666666,
+      12.11666666
+    ],
+    "bounds": [
+      [
+        -61.782178,
+        12.008447
+      ],
+      [
+        -61.607031,
+        12.237012
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "GD",
+    "population": "112K",
+    "area": "344 km²",
+    "gdp": "$1.2 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Eastern Caribbean dollar ($)"
+  },
+  {
+    "iso3": "GTM",
+    "name": "Guatemala",
+    "capital": "Guatemala City",
+    "coordinates": [
+      -90.25,
+      15.5
+    ],
+    "bounds": [
+      [
+        -92.235156,
+        13.736523
+      ],
+      [
+        -88.22832,
+        17.816406
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "GT",
+    "population": "16.6 Million",
+    "area": "108,889 km²",
+    "gdp": "$76.7 Billion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Guatemalan quetzal (Q)"
+  },
+  {
+    "iso3": "GIN",
+    "name": "Guinea",
+    "capital": "Conakry",
+    "coordinates": [
+      -10,
+      11
+    ],
+    "bounds": [
+      [
+        -15.051221,
+        7.215918
+      ],
+      [
+        -7.681201,
+        12.673926
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "GN",
+    "population": "12.8 Million",
+    "area": "245,857 km²",
+    "gdp": "$12.3 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Guinean franc (Fr)"
+  },
+  {
+    "iso3": "GNB",
+    "name": "Guinea-Bissau",
+    "capital": "Bissau",
+    "coordinates": [
+      -15,
+      12
+    ],
+    "bounds": [
+      [
+        -16.711816,
+        10.940137
+      ],
+      [
+        -13.673535,
+        12.679932
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "GW",
+    "population": "1.9 Million",
+    "area": "36,125 km²",
+    "gdp": "$1.3 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "GUY",
+    "name": "Guyana",
+    "capital": "Georgetown",
+    "coordinates": [
+      -59,
+      5
+    ],
+    "bounds": [
+      [
+        -61.39082,
+        1.201221
+      ],
+      [
+        -56.482812,
+        8.549316
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "GY",
+    "population": "783K",
+    "area": "214,969 km²",
+    "gdp": "$5.2 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Guyanese dollar ($)"
+  },
+  {
+    "iso3": "HTI",
+    "name": "Haiti",
+    "capital": "Port-au-Prince",
+    "coordinates": [
+      -72.41666666,
+      19
+    ],
+    "bounds": [
+      [
+        -74.478125,
+        18.03916
+      ],
+      [
+        -71.645312,
+        20.093652
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "HT",
+    "population": "11.3 Million",
+    "area": "27,750 km²",
+    "gdp": "$14.3 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "French",
+      "Haitian Creole"
+    ],
+    "currency": "Haitian gourde (G)"
+  },
+  {
+    "iso3": "HND",
+    "name": "Honduras",
+    "capital": "Tegucigalpa",
+    "coordinates": [
+      -86.5,
+      15
+    ],
+    "bounds": [
+      [
+        -89.362598,
+        12.979248
+      ],
+      [
+        -83.15752,
+        16.513965
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "HN",
+    "population": "9.7 Million",
+    "area": "112,492 km²",
+    "gdp": "$25.1 Billion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Honduran lempira (L)"
+  },
+  {
+    "iso3": "HUN",
+    "name": "Hungary",
+    "capital": "Budapest",
+    "coordinates": [
+      20,
+      47
+    ],
+    "bounds": [
+      [
+        16.093066,
+        45.753027
+      ],
+      [
+        22.87666,
+        48.553467
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "HU",
+    "population": "9.8 Million",
+    "area": "93,028 km²",
+    "gdp": "$163.5 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Hungarian"
+    ],
+    "currency": "Hungarian forint (Ft)"
+  },
+  {
+    "iso3": "ISL",
+    "name": "Iceland",
+    "capital": "Reykjavik",
+    "coordinates": [
+      -18,
+      65
+    ],
+    "bounds": [
+      [
+        -24.475684,
+        63.406689
+      ],
+      [
+        -13.556104,
+        66.526074
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "IS",
+    "population": "361K",
+    "area": "103,000 km²",
+    "gdp": "$24.2 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "Icelandic"
+    ],
+    "currency": "Icelandic króna (kr)"
+  },
+  {
+    "iso3": "IND",
+    "name": "India",
+    "capital": "New Delhi",
+    "coordinates": [
+      77,
+      20
+    ],
+    "bounds": [
+      [
+        68.165039,
+        6.748682
+      ],
+      [
+        97.343555,
+        35.495898
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "IN",
+    "population": "1.37 Billion",
+    "area": "3,287,590 km²",
+    "gdp": "$2.87 Trillion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "currency": "Indian rupee (₹)"
+  },
+  {
+    "iso3": "IDN",
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "coordinates": [
+      120,
+      -5
+    ],
+    "bounds": [
+      [
+        95.206641,
+        -10.909668
+      ],
+      [
+        140.976172,
+        5.907031
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "ID",
+    "population": "270.6 Million",
+    "area": "1,904,569 km²",
+    "gdp": "$1.12 Trillion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Indonesian"
+    ],
+    "currency": "Indonesian rupiah (Rp)"
+  },
+  {
+    "iso3": "IRN",
+    "name": "Iran",
+    "capital": "Tehran",
+    "coordinates": [
+      53,
+      32
+    ],
+    "bounds": [
+      [
+        44.023242,
+        25.1021
+      ],
+      [
+        63.305176,
+        39.768555
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "IR",
+    "population": "82.9 Million",
+    "area": "1,648,195 km²",
+    "gdp": "$454.0 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Persian (Farsi)"
+    ],
+    "currency": "Iranian rial (﷼)"
+  },
+  {
+    "iso3": "IRQ",
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "coordinates": [
+      44,
+      33
+    ],
+    "bounds": [
+      [
+        38.773535,
+        29.063672
+      ],
+      [
+        48.546484,
+        37.371875
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "IQ",
+    "population": "39.3 Million",
+    "area": "438,317 km²",
+    "gdp": "$234.1 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "currency": "Iraqi dinar (ع.د)"
+  },
+  {
+    "iso3": "IRL",
+    "name": "Ireland",
+    "capital": "Dublin",
+    "coordinates": [
+      -8,
+      53
+    ],
+    "bounds": [
+      [
+        -10.390234,
+        51.47373
+      ],
+      [
+        -6.027393,
+        55.36582
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "IE",
+    "population": "4.9 Million",
+    "area": "70,273 km²",
+    "gdp": "$388.7 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "English",
+      "Irish"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "ISR",
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "coordinates": [
+      35.13,
+      31.47
+    ],
+    "bounds": [
+      [
+        34.245313,
+        29.477344
+      ],
+      [
+        35.887977,
+        33.415674
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "IL",
+    "population": "9.1 Million",
+    "area": "20,770 km²",
+    "gdp": "$394.7 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "currency": "Israeli new shekel (₪)"
+  },
+  {
+    "iso3": "ITA",
+    "name": "Italy",
+    "capital": "Rome",
+    "coordinates": [
+      12.83333333,
+      42.83333333
+    ],
+    "bounds": [
+      [
+        6.627734,
+        36.687842
+      ],
+      [
+        18.48584,
+        47.082129
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "IT",
+    "population": "60.3 Million",
+    "area": "301,336 km²",
+    "gdp": "$2.00 Trillion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Italian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "CIV",
+    "name": "Ivory Coast",
+    "capital": "Yamoussoukro",
+    "coordinates": [
+      -5,
+      8
+    ],
+    "bounds": [
+      [
+        -8.603564,
+        4.351318
+      ],
+      [
+        -2.505859,
+        10.724072
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "CI",
+    "population": "25.7 Million",
+    "area": "322,463 km²",
+    "gdp": "$58.5 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "JAM",
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "coordinates": [
+      -77.5,
+      18.25
+    ],
+    "bounds": [
+      [
+        -78.339502,
+        17.714941
+      ],
+      [
+        -76.210791,
+        18.522217
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "JM",
+    "population": "2.9 Million",
+    "area": "10,991 km²",
+    "gdp": "$16.5 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "currency": "Jamaican dollar ($)"
+  },
+  {
+    "iso3": "JPN",
+    "name": "Japan",
+    "capital": "Tokyo",
+    "coordinates": [
+      138,
+      36
+    ],
+    "bounds": [
+      [
+        123.679785,
+        24.266064
+      ],
+      [
+        145.833008,
+        45.509521
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "JP",
+    "population": "126.3 Million",
+    "area": "377,930 km²",
+    "gdp": "$5.08 Trillion",
+    "utcOffset": "UTC+09:00",
+    "languages": [
+      "Japanese"
+    ],
+    "currency": "Japanese yen (¥)"
+  },
+  {
+    "iso3": "JOR",
+    "name": "Jordan",
+    "capital": "Amman",
+    "coordinates": [
+      36,
+      31
+    ],
+    "bounds": [
+      [
+        34.950781,
+        29.190479
+      ],
+      [
+        39.292773,
+        33.372217
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "JO",
+    "population": "10.1 Million",
+    "area": "89,342 km²",
+    "gdp": "$44.5 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Jordanian dinar (د.ا)"
+  },
+  {
+    "iso3": "KAZ",
+    "name": "Kazakhstan",
+    "capital": "Astana",
+    "coordinates": [
+      68,
+      48
+    ],
+    "bounds": [
+      [
+        46.60918,
+        40.608643
+      ],
+      [
+        87.322852,
+        55.3896
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "KZ",
+    "population": "18.5 Million",
+    "area": "2,724,900 km²",
+    "gdp": "$181.7 Billion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "Kazakh",
+      "Russian"
+    ],
+    "currency": "Kazakhstani tenge (₸)"
+  },
+  {
+    "iso3": "KEN",
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "coordinates": [
+      38,
+      1
+    ],
+    "bounds": [
+      [
+        33.9,
+        -4.692383
+      ],
+      [
+        41.883984,
+        5.492285
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "KE",
+    "population": "52.6 Million",
+    "area": "580,367 km²",
+    "gdp": "$95.5 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currency": "Kenyan shilling (Sh)"
+  },
+  {
+    "iso3": "KIR",
+    "name": "Kiribati",
+    "capital": "South Tarawa",
+    "coordinates": [
+      173,
+      1.41666666
+    ],
+    "continent": "Oceania",
+    "flagCode": "KI",
+    "population": "118K",
+    "area": "811 km²",
+    "gdp": "$194 Million",
+    "utcOffset": "UTC+12:00",
+    "languages": [
+      "English",
+      "Gilbertese"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "UNK",
+    "name": "Kosovo",
+    "capital": "Pristina",
+    "coordinates": [
+      21.166667,
+      42.666667
+    ],
+    "continent": "Europe",
+    "flagCode": "XK",
+    "population": "N/A",
+    "area": "10,908 km²",
+    "gdp": "N/A",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "KWT",
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "coordinates": [
+      45.75,
+      29.5
+    ],
+    "bounds": [
+      [
+        46.531445,
+        28.533154
+      ],
+      [
+        48.44248,
+        30.097314
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "KW",
+    "population": "4.2 Million",
+    "area": "17,818 km²",
+    "gdp": "$134.6 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Kuwaiti dinar (د.ك)"
+  },
+  {
+    "iso3": "KGZ",
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "coordinates": [
+      75,
+      41
+    ],
+    "bounds": [
+      [
+        69.229102,
+        39.20752
+      ],
+      [
+        80.246191,
+        43.240381
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "KG",
+    "population": "6.5 Million",
+    "area": "199,951 km²",
+    "gdp": "$8.5 Billion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "currency": "Kyrgyzstani som (с)"
+  },
+  {
+    "iso3": "LAO",
+    "name": "Laos",
+    "capital": "Vientiane",
+    "coordinates": [
+      105,
+      18
+    ],
+    "bounds": [
+      [
+        100.114941,
+        13.921191
+      ],
+      [
+        107.653125,
+        22.495264
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "LA",
+    "population": "7.2 Million",
+    "area": "236,800 km²",
+    "gdp": "$18.2 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Lao"
+    ],
+    "currency": "Lao kip (₭)"
+  },
+  {
+    "iso3": "LVA",
+    "name": "Latvia",
+    "capital": "Riga",
+    "coordinates": [
+      25,
+      57
+    ],
+    "bounds": [
+      [
+        21.014941,
+        55.667529
+      ],
+      [
+        28.202051,
+        58.063428
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "LV",
+    "population": "1.9 Million",
+    "area": "64,559 km²",
+    "gdp": "$34.1 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Latvian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "LBN",
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "coordinates": [
+      35.83333333,
+      33.83333333
+    ],
+    "bounds": [
+      [
+        35.108594,
+        33.075684
+      ],
+      [
+        36.584961,
+        34.678711
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "LB",
+    "population": "6.9 Million",
+    "area": "10,452 km²",
+    "gdp": "$52.0 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Arabic",
+      "French"
+    ],
+    "currency": "Lebanese pound (ل.ل)"
+  },
+  {
+    "iso3": "LSO",
+    "name": "Lesotho",
+    "capital": "Maseru",
+    "coordinates": [
+      28.5,
+      -29.5
+    ],
+    "bounds": [
+      [
+        27.051758,
+        -30.642285
+      ],
+      [
+        29.390723,
+        -28.581738
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "LS",
+    "population": "2.1 Million",
+    "area": "30,355 km²",
+    "gdp": "$2.4 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "Sotho"
+    ],
+    "currency": "Lesotho loti (L)"
+  },
+  {
+    "iso3": "LBR",
+    "name": "Liberia",
+    "capital": "Monrovia",
+    "coordinates": [
+      -9.5,
+      6.5
+    ],
+    "bounds": [
+      [
+        -11.50752,
+        4.351318
+      ],
+      [
+        -7.399902,
+        8.537695
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "LR",
+    "population": "4.9 Million",
+    "area": "111,369 km²",
+    "gdp": "$3.1 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Liberian dollar ($)"
+  },
+  {
+    "iso3": "LBY",
+    "name": "Libya",
+    "capital": "Tripoli",
+    "coordinates": [
+      17,
+      25
+    ],
+    "bounds": [
+      [
+        9.310254,
+        19.496631
+      ],
+      [
+        25.150488,
+        33.181934
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "LY",
+    "population": "6.8 Million",
+    "area": "1,759,540 km²",
+    "gdp": "$52.1 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Libyan dinar (ل.د)"
+  },
+  {
+    "iso3": "LIE",
+    "name": "Liechtenstein",
+    "capital": "Vaduz",
+    "coordinates": [
+      9.53333333,
+      47.26666666
+    ],
+    "bounds": [
+      [
+        9.479492,
+        47.057373
+      ],
+      [
+        9.610547,
+        47.270752
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "LI",
+    "population": "38K",
+    "area": "160 km²",
+    "gdp": "$6.9 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "German"
+    ],
+    "currency": "Swiss franc (Fr)"
+  },
+  {
+    "iso3": "LTU",
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "coordinates": [
+      24,
+      56
+    ],
+    "bounds": [
+      [
+        20.899805,
+        53.892969
+      ],
+      [
+        26.775684,
+        56.411182
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "LT",
+    "population": "2.8 Million",
+    "area": "65,300 km²",
+    "gdp": "$54.6 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Lithuanian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "LUX",
+    "name": "Luxembourg",
+    "capital": "Luxembourg",
+    "coordinates": [
+      6.16666666,
+      49.75
+    ],
+    "bounds": [
+      [
+        5.725,
+        49.445459
+      ],
+      [
+        6.49375,
+        50.167187
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "LU",
+    "population": "620K",
+    "area": "2,586 km²",
+    "gdp": "$71.1 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "MDG",
+    "name": "Madagascar",
+    "capital": "Antananarivo",
+    "coordinates": [
+      47,
+      -20
+    ],
+    "bounds": [
+      [
+        43.257129,
+        -25.570508
+      ],
+      [
+        50.482715,
+        -12.07959
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "MG",
+    "population": "27.0 Million",
+    "area": "587,041 km²",
+    "gdp": "$14.1 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "French",
+      "Malagasy"
+    ],
+    "currency": "Malagasy ariary (Ar)"
+  },
+  {
+    "iso3": "MWI",
+    "name": "Malawi",
+    "capital": "Lilongwe",
+    "coordinates": [
+      34,
+      -13.5
+    ],
+    "bounds": [
+      [
+        32.67041,
+        -17.131055
+      ],
+      [
+        35.892773,
+        -9.39502
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "MW",
+    "population": "18.6 Million",
+    "area": "118,484 km²",
+    "gdp": "$7.7 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "Chewa"
+    ],
+    "currency": "Malawian kwacha (MK)"
+  },
+  {
+    "iso3": "MYS",
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "coordinates": [
+      112.5,
+      2.5
+    ],
+    "bounds": [
+      [
+        99.646289,
+        0.861963
+      ],
+      [
+        119.266309,
+        7.35166
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "MY",
+    "population": "31.9 Million",
+    "area": "330,803 km²",
+    "gdp": "$364.7 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "English",
+      "Malay"
+    ],
+    "currency": "Malaysian ringgit (RM)"
+  },
+  {
+    "iso3": "MDV",
+    "name": "Maldives",
+    "capital": "Malé",
+    "coordinates": [
+      73,
+      3.25
+    ],
+    "bounds": [
+      [
+        73.382031,
+        3.229395
+      ],
+      [
+        73.52832,
+        4.247656
+      ]
+    ],
+    "continent": "Seven seas (open ocean)",
+    "flagCode": "MV",
+    "population": "531K",
+    "area": "300 km²",
+    "gdp": "$5.6 Billion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "Maldivian"
+    ],
+    "currency": "Maldivian rufiyaa (.ރ)"
+  },
+  {
+    "iso3": "MLI",
+    "name": "Mali",
+    "capital": "Bamako",
+    "coordinates": [
+      -4,
+      17
+    ],
+    "bounds": [
+      [
+        -12.280615,
+        10.143262
+      ],
+      [
+        4.234668,
+        24.995605
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ML",
+    "population": "19.7 Million",
+    "area": "1,240,192 km²",
+    "gdp": "$17.3 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "MLT",
+    "name": "Malta",
+    "capital": "Valletta",
+    "coordinates": [
+      14.58333333,
+      35.83333333
+    ],
+    "bounds": [
+      [
+        14.180371,
+        35.820215
+      ],
+      [
+        14.566211,
+        36.075781
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "MT",
+    "population": "503K",
+    "area": "316 km²",
+    "gdp": "$15.0 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "English",
+      "Maltese"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "MHL",
+    "name": "Marshall Islands",
+    "capital": "Majuro",
+    "coordinates": [
+      168,
+      9
+    ],
+    "bounds": [
+      [
+        166.844727,
+        5.799805
+      ],
+      [
+        171.756836,
+        11.168652
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "MH",
+    "population": "59K",
+    "area": "181 km²",
+    "gdp": "$221 Million",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "English",
+      "Marshallese"
+    ],
+    "currency": "United States dollar ($)"
+  },
+  {
+    "iso3": "MRT",
+    "name": "Mauritania",
+    "capital": "Nouakchott",
+    "coordinates": [
+      -12,
+      20
+    ],
+    "bounds": [
+      [
+        -17.063965,
+        14.745361
+      ],
+      [
+        -4.822607,
+        27.285937
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "MR",
+    "population": "4.5 Million",
+    "area": "1,030,700 km²",
+    "gdp": "$7.6 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Mauritanian ouguiya (UM)"
+  },
+  {
+    "iso3": "MUS",
+    "name": "Mauritius",
+    "capital": "Port Louis",
+    "coordinates": [
+      57.55,
+      -20.28333333
+    ],
+    "bounds": [
+      [
+        57.317676,
+        -20.513184
+      ],
+      [
+        57.791992,
+        -19.989941
+      ]
+    ],
+    "continent": "Seven seas (open ocean)",
+    "flagCode": "MU",
+    "population": "1.3 Million",
+    "area": "2,040 km²",
+    "gdp": "$14.0 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "currency": "Mauritian rupee (₨)"
+  },
+  {
+    "iso3": "MEX",
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "coordinates": [
+      -102,
+      23
+    ],
+    "bounds": [
+      [
+        -118.401367,
+        14.54541
+      ],
+      [
+        -86.696289,
+        32.715332
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "MX",
+    "population": "127.6 Million",
+    "area": "1,964,375 km²",
+    "gdp": "$1.27 Trillion",
+    "utcOffset": "UTC-07:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Mexican peso ($)"
+  },
+  {
+    "iso3": "FSM",
+    "name": "Micronesia",
+    "capital": "Palikir",
+    "coordinates": [
+      158.25,
+      6.91666666
+    ],
+    "bounds": [
+      [
+        138.061914,
+        5.277246
+      ],
+      [
+        162.993457,
+        9.593311
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "FM",
+    "population": "114K",
+    "area": "702 km²",
+    "gdp": "$401 Million",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "National Currency"
+  },
+  {
+    "iso3": "MDA",
+    "name": "Moldova",
+    "capital": "Chișinău",
+    "coordinates": [
+      29,
+      47
+    ],
+    "bounds": [
+      [
+        26.618945,
+        45.450439
+      ],
+      [
+        30.131055,
+        48.477734
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "MD",
+    "population": "2.7 Million",
+    "area": "33,846 km²",
+    "gdp": "$12.0 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Moldavian"
+    ],
+    "currency": "Moldovan leu (L)"
+  },
+  {
+    "iso3": "MCO",
+    "name": "Monaco",
+    "capital": "Monaco",
+    "coordinates": [
+      7.4,
+      43.73333333
+    ],
+    "bounds": [
+      [
+        7.377734,
+        43.731738
+      ],
+      [
+        7.438672,
+        43.770898
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "MC",
+    "population": "39K",
+    "area": "2 km²",
+    "gdp": "$7.2 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "MNG",
+    "name": "Mongolia",
+    "capital": "Ulan Bator",
+    "coordinates": [
+      105,
+      46
+    ],
+    "bounds": [
+      [
+        87.743164,
+        41.595508
+      ],
+      [
+        119.897852,
+        52.117285
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "MN",
+    "population": "3.2 Million",
+    "area": "1,564,110 km²",
+    "gdp": "$14.0 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Mongolian"
+    ],
+    "currency": "Mongolian tögrög (₮)"
+  },
+  {
+    "iso3": "MNE",
+    "name": "Montenegro",
+    "capital": "Podgorica",
+    "coordinates": [
+      19.3,
+      42.5
+    ],
+    "bounds": [
+      [
+        18.436328,
+        41.869092
+      ],
+      [
+        20.347656,
+        43.542334
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "ME",
+    "population": "622K",
+    "area": "13,812 km²",
+    "gdp": "$5.5 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Montenegrin"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "MAR",
+    "name": "Morocco",
+    "capital": "Rabat",
+    "coordinates": [
+      -5,
+      32
+    ],
+    "bounds": [
+      [
+        -17.003076,
+        21.420703
+      ],
+      [
+        -1.065527,
+        35.929883
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "MA",
+    "population": "36.5 Million",
+    "area": "446,550 km²",
+    "gdp": "$119.7 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Arabic",
+      "Berber"
+    ],
+    "currency": "Moroccan dirham (د.م.)"
+  },
+  {
+    "iso3": "MOZ",
+    "name": "Mozambique",
+    "capital": "Maputo",
+    "coordinates": [
+      35,
+      -18.25
+    ],
+    "bounds": [
+      [
+        30.221777,
+        -26.861621
+      ],
+      [
+        40.844531,
+        -10.464355
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "MZ",
+    "population": "30.4 Million",
+    "area": "801,590 km²",
+    "gdp": "$15.3 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "Mozambican metical (MT)"
+  },
+  {
+    "iso3": "MMR",
+    "name": "Myanmar",
+    "capital": "Naypyidaw",
+    "coordinates": [
+      98,
+      22
+    ],
+    "bounds": [
+      [
+        92.17959,
+        9.875391
+      ],
+      [
+        101.147266,
+        28.517041
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "MM",
+    "population": "54.0 Million",
+    "area": "676,578 km²",
+    "gdp": "$76.1 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Burmese"
+    ],
+    "currency": "Burmese kyat (Ks)"
+  },
+  {
+    "iso3": "NAM",
+    "name": "Namibia",
+    "capital": "Windhoek",
+    "coordinates": [
+      17,
+      -22
+    ],
+    "bounds": [
+      [
+        11.72168,
+        -28.93877
+      ],
+      [
+        25.258789,
+        -16.967676
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "NA",
+    "population": "2.5 Million",
+    "area": "825,615 km²",
+    "gdp": "$12.4 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero"
+    ],
+    "currency": "Namibian dollar ($)"
+  },
+  {
+    "iso3": "NRU",
+    "name": "Nauru",
+    "capital": "Yaren",
+    "coordinates": [
+      166.91666666,
+      -0.53333333
+    ],
+    "bounds": [
+      [
+        166.907031,
+        -0.550781
+      ],
+      [
+        166.958398,
+        -0.489355
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "NR",
+    "population": "13K",
+    "area": "21 km²",
+    "gdp": "$118 Million",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "English",
+      "Nauru"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "NPL",
+    "name": "Nepal",
+    "capital": "Kathmandu",
+    "coordinates": [
+      84,
+      28
+    ],
+    "bounds": [
+      [
+        80.05166,
+        26.360303
+      ],
+      [
+        88.161523,
+        30.3875
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "NP",
+    "population": "28.6 Million",
+    "area": "147,181 km²",
+    "gdp": "$30.6 Billion",
+    "utcOffset": "UTC+06:00",
+    "languages": [
+      "Nepali"
+    ],
+    "currency": "Nepalese rupee (₨)"
+  },
+  {
+    "iso3": "NLD",
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "coordinates": [
+      5.75,
+      52.5
+    ],
+    "bounds": [
+      [
+        -68.371094,
+        12.03208
+      ],
+      [
+        7.197266,
+        53.625488
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "NL",
+    "population": "17.3 Million",
+    "area": "41,850 km²",
+    "gdp": "$907.0 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Dutch"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "NZL",
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "coordinates": [
+      174,
+      -41
+    ],
+    "continent": "Oceania",
+    "flagCode": "NZ",
+    "population": "4.9 Million",
+    "area": "270,467 km²",
+    "gdp": "$206.9 Billion",
+    "utcOffset": "UTC+12:00",
+    "languages": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "currency": "New Zealand dollar ($)"
+  },
+  {
+    "iso3": "NIC",
+    "name": "Nicaragua",
+    "capital": "Managua",
+    "coordinates": [
+      -85,
+      13
+    ],
+    "bounds": [
+      [
+        -87.670166,
+        10.735352
+      ],
+      [
+        -83.15752,
+        15.008057
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "NI",
+    "population": "6.5 Million",
+    "area": "130,373 km²",
+    "gdp": "$12.5 Billion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Nicaraguan córdoba (C$)"
+  },
+  {
+    "iso3": "NER",
+    "name": "Niger",
+    "capital": "Niamey",
+    "coordinates": [
+      8,
+      16
+    ],
+    "bounds": [
+      [
+        0.163867,
+        11.696289
+      ],
+      [
+        15.963184,
+        23.517871
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "NE",
+    "population": "23.3 Million",
+    "area": "1,267,000 km²",
+    "gdp": "$12.9 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "NGA",
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "coordinates": [
+      8,
+      10
+    ],
+    "bounds": [
+      [
+        2.686035,
+        4.277393
+      ],
+      [
+        14.627148,
+        13.872852
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "NG",
+    "population": "201.0 Million",
+    "area": "923,768 km²",
+    "gdp": "$448.1 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Nigerian naira (₦)"
+  },
+  {
+    "iso3": "PRK",
+    "name": "North Korea",
+    "capital": "Pyongyang",
+    "coordinates": [
+      127,
+      40
+    ],
+    "bounds": [
+      [
+        124.348633,
+        37.719043
+      ],
+      [
+        130.687305,
+        42.998145
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "KP",
+    "population": "25.7 Million",
+    "area": "120,538 km²",
+    "gdp": "$40.0 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Korean"
+    ],
+    "currency": "North Korean won (₩)"
+  },
+  {
+    "iso3": "MKD",
+    "name": "North Macedonia",
+    "capital": "Skopje",
+    "coordinates": [
+      22,
+      41.83333333
+    ],
+    "bounds": [
+      [
+        20.448633,
+        40.849902
+      ],
+      [
+        23.005664,
+        42.358154
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "MK",
+    "population": "2.1 Million",
+    "area": "25,713 km²",
+    "gdp": "$12.5 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Macedonian"
+    ],
+    "currency": "denar (den)"
+  },
+  {
+    "iso3": "NOR",
+    "name": "Norway",
+    "capital": "Oslo",
+    "coordinates": [
+      10,
+      62
+    ],
+    "bounds": [
+      [
+        -9.098877,
+        58.020947
+      ],
+      [
+        33.629297,
+        80.477832
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "NO",
+    "population": "5.3 Million",
+    "area": "323,802 km²",
+    "gdp": "$403.3 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "currency": "Norwegian krone (kr)"
+  },
+  {
+    "iso3": "OMN",
+    "name": "Oman",
+    "capital": "Muscat",
+    "coordinates": [
+      57,
+      21
+    ],
+    "bounds": [
+      [
+        51.977637,
+        16.648389
+      ],
+      [
+        59.8375,
+        26.356348
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "OM",
+    "population": "5.0 Million",
+    "area": "309,500 km²",
+    "gdp": "$76.3 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Omani rial (ر.ع.)"
+  },
+  {
+    "iso3": "PAK",
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "coordinates": [
+      70,
+      30
+    ],
+    "bounds": [
+      [
+        60.843359,
+        23.753369
+      ],
+      [
+        77.048633,
+        37.03667
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "PK",
+    "population": "216.6 Million",
+    "area": "881,912 km²",
+    "gdp": "$278.2 Billion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "English",
+      "Urdu"
+    ],
+    "currency": "Pakistani rupee (₨)"
+  },
+  {
+    "iso3": "PLW",
+    "name": "Palau",
+    "capital": "Ngerulmud",
+    "coordinates": [
+      134.5,
+      7.5
+    ],
+    "bounds": [
+      [
+        131.134961,
+        3.021875
+      ],
+      [
+        134.65957,
+        7.712109
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "PW",
+    "population": "18K",
+    "area": "459 km²",
+    "gdp": "$268 Million",
+    "utcOffset": "UTC+09:00",
+    "languages": [
+      "English",
+      "Palauan"
+    ],
+    "currency": "United States dollar ($)"
+  },
+  {
+    "iso3": "PAN",
+    "name": "Panama",
+    "capital": "Panama City",
+    "coordinates": [
+      -80,
+      9
+    ],
+    "bounds": [
+      [
+        -83.027344,
+        7.220068
+      ],
+      [
+        -77.195996,
+        9.597852
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "PA",
+    "population": "4.2 Million",
+    "area": "75,417 km²",
+    "gdp": "$66.8 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Panamanian balboa (B/.)"
+  },
+  {
+    "iso3": "PNG",
+    "name": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "coordinates": [
+      147,
+      -6
+    ],
+    "bounds": [
+      [
+        140.862305,
+        -11.630566
+      ],
+      [
+        155.957617,
+        -1.353223
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "PG",
+    "population": "8.8 Million",
+    "area": "462,840 km²",
+    "gdp": "$24.8 Billion",
+    "utcOffset": "UTC+10:00",
+    "languages": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "currency": "Papua New Guinean kina (K)"
+  },
+  {
+    "iso3": "PRY",
+    "name": "Paraguay",
+    "capital": "Asunción",
+    "coordinates": [
+      -58,
+      -23
+    ],
+    "bounds": [
+      [
+        -62.650977,
+        -27.553809
+      ],
+      [
+        -54.241797,
+        -19.28623
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "PY",
+    "population": "7.0 Million",
+    "area": "406,752 km²",
+    "gdp": "$38.1 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "currency": "Paraguayan guaraní (₲)"
+  },
+  {
+    "iso3": "PER",
+    "name": "Peru",
+    "capital": "Lima",
+    "coordinates": [
+      -76,
+      -10
+    ],
+    "bounds": [
+      [
+        -81.336621,
+        -18.345605
+      ],
+      [
+        -68.685254,
+        -0.041748
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "PE",
+    "population": "32.5 Million",
+    "area": "1,285,216 km²",
+    "gdp": "$226.8 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "currency": "Peruvian sol (S/.)"
+  },
+  {
+    "iso3": "PHL",
+    "name": "Philippines",
+    "capital": "Manila",
+    "coordinates": [
+      122,
+      13
+    ],
+    "bounds": [
+      [
+        116.969531,
+        5.060205
+      ],
+      [
+        126.593359,
+        20.84126
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "PH",
+    "population": "108.1 Million",
+    "area": "342,353 km²",
+    "gdp": "$376.8 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "English",
+      "Filipino"
+    ],
+    "currency": "Philippine peso (₱)"
+  },
+  {
+    "iso3": "POL",
+    "name": "Poland",
+    "capital": "Warsaw",
+    "coordinates": [
+      20,
+      52
+    ],
+    "bounds": [
+      [
+        14.128613,
+        49.020752
+      ],
+      [
+        24.105762,
+        54.838184
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "PL",
+    "population": "38.0 Million",
+    "area": "312,679 km²",
+    "gdp": "$595.9 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Polish"
+    ],
+    "currency": "Polish złoty (zł)"
+  },
+  {
+    "iso3": "PRT",
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "coordinates": [
+      -8,
+      39.5
+    ],
+    "bounds": [
+      [
+        -31.282959,
+        32.648291
+      ],
+      [
+        -6.2125,
+        42.137402
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "PT",
+    "population": "10.3 Million",
+    "area": "92,090 km²",
+    "gdp": "$238.8 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "QAT",
+    "name": "Qatar",
+    "capital": "Doha",
+    "coordinates": [
+      51.25,
+      25.5
+    ],
+    "bounds": [
+      [
+        50.75459,
+        24.564648
+      ],
+      [
+        51.608887,
+        26.153271
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "QA",
+    "population": "2.8 Million",
+    "area": "11,586 km²",
+    "gdp": "$175.8 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Qatari riyal (ر.ق)"
+  },
+  {
+    "iso3": "ROU",
+    "name": "Romania",
+    "capital": "Bucharest",
+    "coordinates": [
+      25,
+      46
+    ],
+    "bounds": [
+      [
+        20.241797,
+        43.670801
+      ],
+      [
+        29.705859,
+        48.263477
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "RO",
+    "population": "19.4 Million",
+    "area": "238,391 km²",
+    "gdp": "$250.1 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Romanian"
+    ],
+    "currency": "Romanian leu (lei)"
+  },
+  {
+    "iso3": "RUS",
+    "name": "Russia",
+    "capital": "Moscow",
+    "coordinates": [
+      100,
+      60
+    ],
+    "continent": "Asia",
+    "flagCode": "RU",
+    "population": "144.4 Million",
+    "area": "17,098,242 km²",
+    "gdp": "$1.70 Trillion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Russian"
+    ],
+    "currency": "Russian ruble (₽)"
+  },
+  {
+    "iso3": "RWA",
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "coordinates": [
+      30,
+      -2
+    ],
+    "bounds": [
+      [
+        28.857617,
+        -2.808594
+      ],
+      [
+        30.876563,
+        -1.063086
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "RW",
+    "population": "12.6 Million",
+    "area": "26,338 km²",
+    "gdp": "$10.4 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "currency": "Rwandan franc (Fr)"
+  },
+  {
+    "iso3": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "coordinates": [
+      -62.75,
+      17.33333333
+    ],
+    "bounds": [
+      [
+        -62.840479,
+        17.100586
+      ],
+      [
+        -62.532227,
+        17.402588
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "KN",
+    "population": "53K",
+    "area": "261 km²",
+    "gdp": "$1.1 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Eastern Caribbean dollar ($)"
+  },
+  {
+    "iso3": "LCA",
+    "name": "Saint Lucia",
+    "capital": "Castries",
+    "coordinates": [
+      -60.96666666,
+      13.88333333
+    ],
+    "bounds": [
+      [
+        -61.073145,
+        13.717578
+      ],
+      [
+        -60.886768,
+        14.093359
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "LC",
+    "population": "183K",
+    "area": "616 km²",
+    "gdp": "$2.1 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Eastern Caribbean dollar ($)"
+  },
+  {
+    "iso3": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "coordinates": [
+      -61.2,
+      13.25
+    ],
+    "bounds": [
+      [
+        -61.353516,
+        12.694727
+      ],
+      [
+        -61.124023,
+        13.35874
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "VC",
+    "population": "111K",
+    "area": "389 km²",
+    "gdp": "$824 Million",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Eastern Caribbean dollar ($)"
+  },
+  {
+    "iso3": "WSM",
+    "name": "Samoa",
+    "capital": "Apia",
+    "coordinates": [
+      -172.33333333,
+      -13.58333333
+    ],
+    "bounds": [
+      [
+        -172.778516,
+        -14.047266
+      ],
+      [
+        -171.449561,
+        -13.465234
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "WS",
+    "population": "197K",
+    "area": "2,842 km²",
+    "gdp": "$852 Million",
+    "utcOffset": "UTC-11:00",
+    "languages": [
+      "English",
+      "Samoan"
+    ],
+    "currency": "Samoan tālā (T)"
+  },
+  {
+    "iso3": "SMR",
+    "name": "San Marino",
+    "capital": "City of San Marino",
+    "coordinates": [
+      12.41666666,
+      43.76666666
+    ],
+    "bounds": [
+      [
+        12.396875,
+        43.894092
+      ],
+      [
+        12.514648,
+        43.989746
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "SM",
+    "population": "34K",
+    "area": "61 km²",
+    "gdp": "$1.7 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Italian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "STP",
+    "name": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "coordinates": [
+      7,
+      1
+    ],
+    "bounds": [
+      [
+        6.468164,
+        0.047363
+      ],
+      [
+        7.452344,
+        1.699121
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ST",
+    "population": "215K",
+    "area": "964 km²",
+    "gdp": "$418 Million",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Portuguese"
+    ],
+    "currency": "São Tomé and Príncipe dobra (Db)"
+  },
+  {
+    "iso3": "SAU",
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "coordinates": [
+      45,
+      25
+    ],
+    "bounds": [
+      [
+        34.616211,
+        16.371777
+      ],
+      [
+        55.641016,
+        32.124512
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "SA",
+    "population": "34.3 Million",
+    "area": "2,149,690 km²",
+    "gdp": "$793.0 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Saudi riyal (ر.س)"
+  },
+  {
+    "iso3": "SEN",
+    "name": "Senegal",
+    "capital": "Dakar",
+    "coordinates": [
+      -14,
+      14
+    ],
+    "bounds": [
+      [
+        -17.535645,
+        12.328027
+      ],
+      [
+        -11.382422,
+        16.678906
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SN",
+    "population": "16.3 Million",
+    "area": "196,722 km²",
+    "gdp": "$23.6 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "SRB",
+    "name": "Serbia",
+    "capital": "Belgrade",
+    "coordinates": [
+      21,
+      44
+    ],
+    "bounds": [
+      [
+        18.839063,
+        42.242139
+      ],
+      [
+        22.976855,
+        46.169189
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "RS",
+    "population": "6.9 Million",
+    "area": "88,361 km²",
+    "gdp": "$51.5 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Serbian"
+    ],
+    "currency": "Serbian dinar (дин.)"
+  },
+  {
+    "iso3": "SYC",
+    "name": "Seychelles",
+    "capital": "Victoria",
+    "coordinates": [
+      55.66666666,
+      -4.58333333
+    ],
+    "bounds": [
+      [
+        55.383398,
+        -4.785547
+      ],
+      [
+        55.542969,
+        -4.558789
+      ]
+    ],
+    "continent": "Seven seas (open ocean)",
+    "flagCode": "SC",
+    "population": "98K",
+    "area": "452 km²",
+    "gdp": "$1.7 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "currency": "Seychellois rupee (₨)"
+  },
+  {
+    "iso3": "SLE",
+    "name": "Sierra Leone",
+    "capital": "Freetown",
+    "coordinates": [
+      -11.5,
+      8.5
+    ],
+    "bounds": [
+      [
+        -13.292676,
+        6.906543
+      ],
+      [
+        -10.283203,
+        9.996533
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SL",
+    "population": "7.8 Million",
+    "area": "71,740 km²",
+    "gdp": "$4.1 Billion",
+    "utcOffset": "UTC-01:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Sierra Leonean leone (Le)"
+  },
+  {
+    "iso3": "SGP",
+    "name": "Singapore",
+    "capital": "Singapore",
+    "coordinates": [
+      103.8,
+      1.36666666
+    ],
+    "bounds": [
+      [
+        103.650195,
+        1.265381
+      ],
+      [
+        103.996387,
+        1.44707
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "SG",
+    "population": "5.7 Million",
+    "area": "710 km²",
+    "gdp": "$372.1 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "currency": "Singapore dollar ($)"
+  },
+  {
+    "iso3": "SVK",
+    "name": "Slovakia",
+    "capital": "Bratislava",
+    "coordinates": [
+      19.5,
+      48.66666666
+    ],
+    "bounds": [
+      [
+        16.862695,
+        47.763428
+      ],
+      [
+        22.538672,
+        49.597705
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "SK",
+    "population": "5.5 Million",
+    "area": "49,037 km²",
+    "gdp": "$105.1 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Slovak"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "SVN",
+    "name": "Slovenia",
+    "capital": "Ljubljana",
+    "coordinates": [
+      14.81666666,
+      46.11666666
+    ],
+    "bounds": [
+      [
+        13.378223,
+        45.428369
+      ],
+      [
+        16.516211,
+        46.863281
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "SI",
+    "population": "2.1 Million",
+    "area": "20,273 km²",
+    "gdp": "$54.2 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Slovene"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "SLB",
+    "name": "Solomon Islands",
+    "capital": "Honiara",
+    "coordinates": [
+      159,
+      -8
+    ],
+    "bounds": [
+      [
+        155.677539,
+        -11.832227
+      ],
+      [
+        166.929199,
+        -6.608887
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "SB",
+    "population": "670K",
+    "area": "28,896 km²",
+    "gdp": "$1.6 Billion",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Solomon Islands dollar ($)"
+  },
+  {
+    "iso3": "SOM",
+    "name": "Somalia",
+    "capital": "Mogadishu",
+    "coordinates": [
+      49,
+      10
+    ],
+    "bounds": [
+      [
+        40.964453,
+        -1.695312
+      ],
+      [
+        51.390234,
+        11.983691
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SO",
+    "population": "10.2 Million",
+    "area": "637,657 km²",
+    "gdp": "$4.7 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic",
+      "Somali"
+    ],
+    "currency": "Somali shilling (Sh)"
+  },
+  {
+    "iso3": "ZAF",
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "coordinates": [
+      24,
+      -29
+    ],
+    "bounds": [
+      [
+        16.447559,
+        -46.962891
+      ],
+      [
+        37.887695,
+        -22.146289
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ZA",
+    "population": "58.6 Million",
+    "area": "1,221,037 km²",
+    "gdp": "$351.4 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho"
+    ],
+    "currency": "South African rand (R)"
+  },
+  {
+    "iso3": "KOR",
+    "name": "South Korea",
+    "capital": "Seoul",
+    "coordinates": [
+      127.5,
+      37
+    ],
+    "bounds": [
+      [
+        126.00752,
+        33.201514
+      ],
+      [
+        130.934277,
+        38.623437
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "KR",
+    "population": "51.7 Million",
+    "area": "100,210 km²",
+    "gdp": "$1.65 Trillion",
+    "utcOffset": "UTC+09:00",
+    "languages": [
+      "Korean"
+    ],
+    "currency": "South Korean won (₩)"
+  },
+  {
+    "iso3": "SSD",
+    "name": "South Sudan",
+    "capital": "Juba",
+    "coordinates": [
+      30,
+      7
+    ],
+    "continent": "Africa",
+    "flagCode": "SS",
+    "population": "N/A",
+    "area": "619,745 km²",
+    "gdp": "N/A",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "South Sudanese pound (£)"
+  },
+  {
+    "iso3": "ESP",
+    "name": "Spain",
+    "capital": "Madrid",
+    "coordinates": [
+      -4,
+      40
+    ],
+    "bounds": [
+      [
+        -18.160547,
+        27.646387
+      ],
+      [
+        4.32207,
+        43.764551
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "ES",
+    "population": "47.1 Million",
+    "area": "505,992 km²",
+    "gdp": "$1.39 Trillion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "LKA",
+    "name": "Sri Lanka",
+    "capital": "Colombo",
+    "coordinates": [
+      81,
+      7
+    ],
+    "bounds": [
+      [
+        79.707812,
+        5.949365
+      ],
+      [
+        81.876953,
+        9.812695
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "LK",
+    "population": "21.8 Million",
+    "area": "65,610 km²",
+    "gdp": "$84.0 Billion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "currency": "Sri Lankan rupee (Rs රු)"
+  },
+  {
+    "iso3": "SDN",
+    "name": "Sudan",
+    "capital": "Khartoum",
+    "coordinates": [
+      30,
+      15
+    ],
+    "bounds": [
+      [
+        21.825293,
+        8.665625
+      ],
+      [
+        38.609473,
+        22.202441
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SD",
+    "population": "42.8 Million",
+    "area": "1,886,068 km²",
+    "gdp": "$30.5 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Arabic",
+      "English"
+    ],
+    "currency": "Sudanese pound (PT)"
+  },
+  {
+    "iso3": "SUR",
+    "name": "Suriname",
+    "capital": "Paramaribo",
+    "coordinates": [
+      -56,
+      4
+    ],
+    "bounds": [
+      [
+        -58.054492,
+        1.842236
+      ],
+      [
+        -53.990479,
+        5.993457
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "SR",
+    "population": "581K",
+    "area": "163,820 km²",
+    "gdp": "$3.7 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Dutch"
+    ],
+    "currency": "Surinamese dollar ($)"
+  },
+  {
+    "iso3": "SWE",
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "coordinates": [
+      15,
+      62
+    ],
+    "bounds": [
+      [
+        11.147168,
+        55.346387
+      ],
+      [
+        24.155469,
+        69.036865
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "SE",
+    "population": "10.3 Million",
+    "area": "450,295 km²",
+    "gdp": "$530.9 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Swedish"
+    ],
+    "currency": "Swedish krona (kr)"
+  },
+  {
+    "iso3": "CHE",
+    "name": "Switzerland",
+    "capital": "Bern",
+    "coordinates": [
+      8,
+      47
+    ],
+    "bounds": [
+      [
+        5.97002,
+        45.830029
+      ],
+      [
+        10.45459,
+        47.775635
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "CH",
+    "population": "8.6 Million",
+    "area": "41,284 km²",
+    "gdp": "$703.1 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "currency": "Swiss franc (Fr.)"
+  },
+  {
+    "iso3": "SYR",
+    "name": "Syria",
+    "capital": "Damascus",
+    "coordinates": [
+      38,
+      35
+    ],
+    "bounds": [
+      [
+        35.764453,
+        32.317285
+      ],
+      [
+        42.359082,
+        37.297266
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "SY",
+    "population": "17.1 Million",
+    "area": "185,180 km²",
+    "gdp": "$98.8 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Syrian pound (£)"
+  },
+  {
+    "iso3": "TJK",
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "coordinates": [
+      71,
+      39
+    ],
+    "bounds": [
+      [
+        67.349609,
+        36.684033
+      ],
+      [
+        75.11875,
+        41.035107
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "TJ",
+    "population": "9.3 Million",
+    "area": "143,100 km²",
+    "gdp": "$8.1 Billion",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "Russian",
+      "Tajik"
+    ],
+    "currency": "Tajikistani somoni (ЅМ)"
+  },
+  {
+    "iso3": "TZA",
+    "name": "Tanzania",
+    "capital": "Dodoma",
+    "coordinates": [
+      35,
+      -6
+    ],
+    "bounds": [
+      [
+        29.323438,
+        -11.716211
+      ],
+      [
+        40.463574,
+        -0.994922
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "TZ",
+    "population": "58.0 Million",
+    "area": "945,087 km²",
+    "gdp": "$63.2 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currency": "Tanzanian shilling (Sh)"
+  },
+  {
+    "iso3": "THA",
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "coordinates": [
+      100,
+      15
+    ],
+    "bounds": [
+      [
+        97.373926,
+        5.636768
+      ],
+      [
+        105.641016,
+        20.424414
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "TH",
+    "population": "69.6 Million",
+    "area": "513,120 km²",
+    "gdp": "$543.5 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Thai"
+    ],
+    "currency": "Thai baht (฿)"
+  },
+  {
+    "iso3": "TLS",
+    "name": "Timor-Leste",
+    "capital": "Dili",
+    "coordinates": [
+      125.91666666,
+      -8.83333333
+    ],
+    "bounds": [
+      [
+        124.036328,
+        -9.511914
+      ],
+      [
+        127.296094,
+        -8.139941
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "TL",
+    "population": "1.3 Million",
+    "area": "14,874 km²",
+    "gdp": "$2.0 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "currency": "United States dollar ($)"
+  },
+  {
+    "iso3": "TGO",
+    "name": "Togo",
+    "capital": "Lomé",
+    "coordinates": [
+      1.16666666,
+      8
+    ],
+    "bounds": [
+      [
+        -0.090186,
+        6.089404
+      ],
+      [
+        1.77793,
+        11.115625
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "TG",
+    "population": "8.1 Million",
+    "area": "56,785 km²",
+    "gdp": "$5.5 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "West African CFA franc (Fr)"
+  },
+  {
+    "iso3": "TON",
+    "name": "Tonga",
+    "capital": "Nuku'alofa",
+    "coordinates": [
+      -175,
+      -20
+    ],
+    "bounds": [
+      [
+        -175.362354,
+        -21.450586
+      ],
+      [
+        -173.921875,
+        -18.565332
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "TO",
+    "population": "104K",
+    "area": "747 km²",
+    "gdp": "$512 Million",
+    "utcOffset": "UTC-12:00",
+    "languages": [
+      "English",
+      "Tongan"
+    ],
+    "currency": "Tongan paʻanga (T$)"
+  },
+  {
+    "iso3": "TTO",
+    "name": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "coordinates": [
+      -61,
+      11
+    ],
+    "bounds": [
+      [
+        -61.906104,
+        10.064648
+      ],
+      [
+        -60.525488,
+        11.325391
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "TT",
+    "population": "1.4 Million",
+    "area": "5,130 km²",
+    "gdp": "$24.3 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Trinidad and Tobago dollar ($)"
+  },
+  {
+    "iso3": "TUN",
+    "name": "Tunisia",
+    "capital": "Tunis",
+    "coordinates": [
+      9,
+      34
+    ],
+    "bounds": [
+      [
+        7.495605,
+        30.229395
+      ],
+      [
+        11.535938,
+        37.340381
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "TN",
+    "population": "11.7 Million",
+    "area": "163,610 km²",
+    "gdp": "$38.8 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Tunisian dinar (د.ت)"
+  },
+  {
+    "iso3": "TUR",
+    "name": "Türkiye",
+    "capital": "Ankara",
+    "coordinates": [
+      35,
+      39
+    ],
+    "bounds": [
+      [
+        25.668945,
+        35.831445
+      ],
+      [
+        44.817188,
+        42.093262
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "TR",
+    "population": "83.4 Million",
+    "area": "783,562 km²",
+    "gdp": "$761.4 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Turkish"
+    ],
+    "currency": "Turkish lira (₺)"
+  },
+  {
+    "iso3": "TKM",
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "coordinates": [
+      60,
+      40
+    ],
+    "bounds": [
+      [
+        52.493848,
+        35.170801
+      ],
+      [
+        66.629297,
+        42.778467
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "TM",
+    "population": "5.9 Million",
+    "area": "488,100 km²",
+    "gdp": "$40.8 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Russian",
+      "Turkmen"
+    ],
+    "currency": "Turkmenistan manat (m)"
+  },
+  {
+    "iso3": "TUV",
+    "name": "Tuvalu",
+    "capital": "Funafuti",
+    "coordinates": [
+      178,
+      -8
+    ],
+    "bounds": [
+      [
+        179.195703,
+        -8.534961
+      ],
+      [
+        179.216602,
+        -8.466309
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "TV",
+    "population": "12K",
+    "area": "26 km²",
+    "gdp": "$47 Million",
+    "utcOffset": "UTC+12:00",
+    "languages": [
+      "English",
+      "Tuvaluan"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "UGA",
+    "name": "Uganda",
+    "capital": "Kampala",
+    "coordinates": [
+      32,
+      1
+    ],
+    "bounds": [
+      [
+        29.561914,
+        -1.469922
+      ],
+      [
+        34.978223,
+        4.220215
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "UG",
+    "population": "44.3 Million",
+    "area": "241,550 km²",
+    "gdp": "$35.2 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English",
+      "Swahili"
+    ],
+    "currency": "Ugandan shilling (Sh)"
+  },
+  {
+    "iso3": "UKR",
+    "name": "Ukraine",
+    "capital": "Kyiv",
+    "coordinates": [
+      32,
+      49
+    ],
+    "bounds": [
+      [
+        22.131836,
+        45.234131
+      ],
+      [
+        40.12832,
+        52.353564
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "UA",
+    "population": "44.4 Million",
+    "area": "603,500 km²",
+    "gdp": "$153.8 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Ukrainian"
+    ],
+    "currency": "Ukrainian hryvnia (₴)"
+  },
+  {
+    "iso3": "ARE",
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "coordinates": [
+      54,
+      24
+    ],
+    "bounds": [
+      [
+        51.568359,
+        22.621484
+      ],
+      [
+        56.387988,
+        26.068164
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "AE",
+    "population": "9.8 Million",
+    "area": "83,600 km²",
+    "gdp": "$421.1 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "United Arab Emirates dirham (د.إ)"
+  },
+  {
+    "iso3": "GBR",
+    "name": "United Kingdom",
+    "capital": "London",
+    "coordinates": [
+      -2,
+      54
+    ],
+    "bounds": [
+      [
+        -8.144824,
+        50.021387
+      ],
+      [
+        1.746582,
+        60.831885
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "GB",
+    "population": "66.8 Million",
+    "area": "242,900 km²",
+    "gdp": "$2.83 Trillion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "British pound (£)"
+  },
+  {
+    "iso3": "USA",
+    "name": "United States",
+    "capital": "Washington D.C.",
+    "coordinates": [
+      -97,
+      38
+    ],
+    "continent": "North America",
+    "flagCode": "US",
+    "population": "328.2 Million",
+    "area": "9,372,610 km²",
+    "gdp": "$21.43 Trillion",
+    "utcOffset": "UTC-06:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "United States dollar ($)"
+  },
+  {
+    "iso3": "URY",
+    "name": "Uruguay",
+    "capital": "Montevideo",
+    "coordinates": [
+      -56,
+      -33
+    ],
+    "bounds": [
+      [
+        -58.438135,
+        -34.932813
+      ],
+      [
+        -53.125586,
+        -30.101074
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "UY",
+    "population": "3.5 Million",
+    "area": "181,034 km²",
+    "gdp": "$56.0 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Uruguayan peso ($)"
+  },
+  {
+    "iso3": "UZB",
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "coordinates": [
+      64,
+      41
+    ],
+    "bounds": [
+      [
+        55.975684,
+        37.172217
+      ],
+      [
+        73.136914,
+        45.555371
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "UZ",
+    "population": "33.6 Million",
+    "area": "447,400 km²",
+    "gdp": "$57.9 Billion",
+    "utcOffset": "UTC+04:00",
+    "languages": [
+      "Russian",
+      "Uzbek"
+    ],
+    "currency": "Uzbekistani soʻm (so'm)"
+  },
+  {
+    "iso3": "VUT",
+    "name": "Vanuatu",
+    "capital": "Port Vila",
+    "coordinates": [
+      167,
+      -16
+    ],
+    "bounds": [
+      [
+        166.526074,
+        -20.241797
+      ],
+      [
+        169.896289,
+        -13.709473
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "VU",
+    "population": "300K",
+    "area": "12,189 km²",
+    "gdp": "$934 Million",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "currency": "Vanuatu vatu (Vt)"
+  },
+  {
+    "iso3": "VAT",
+    "name": "Vatican City",
+    "capital": "Vatican City",
+    "coordinates": [
+      12.45,
+      41.9
+    ],
+    "bounds": [
+      [
+        12.427539,
+        41.897559
+      ],
+      [
+        12.43916,
+        41.906201
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "VA",
+    "population": "825",
+    "area": "0 km²",
+    "gdp": "$-99 Million",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Italian",
+      "Latin"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "VEN",
+    "name": "Venezuela",
+    "capital": "Caracas",
+    "coordinates": [
+      -66,
+      8
+    ],
+    "bounds": [
+      [
+        -73.366211,
+        0.687988
+      ],
+      [
+        -59.828906,
+        12.177881
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "VE",
+    "population": "28.5 Million",
+    "area": "916,445 km²",
+    "gdp": "$482.4 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Spanish"
+    ],
+    "currency": "Venezuelan bolívar soberano (Bs.S.)"
+  },
+  {
+    "iso3": "VNM",
+    "name": "Vietnam",
+    "capital": "Hanoi",
+    "coordinates": [
+      107.83333333,
+      16.16666666
+    ],
+    "bounds": [
+      [
+        102.127441,
+        8.583252
+      ],
+      [
+        109.444922,
+        23.345215
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "VN",
+    "population": "96.5 Million",
+    "area": "331,212 km²",
+    "gdp": "$261.9 Billion",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "Vietnamese"
+    ],
+    "currency": "Vietnamese đồng (₫)"
+  },
+  {
+    "iso3": "YEM",
+    "name": "Yemen",
+    "capital": "Sana'a",
+    "coordinates": [
+      48,
+      15
+    ],
+    "bounds": [
+      [
+        42.549023,
+        12.318994
+      ],
+      [
+        54.511133,
+        18.996143
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "YE",
+    "population": "29.2 Million",
+    "area": "527,968 km²",
+    "gdp": "$22.6 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Yemeni rial (﷼)"
+  },
+  {
+    "iso3": "ZMB",
+    "name": "Zambia",
+    "capital": "Lusaka",
+    "coordinates": [
+      30,
+      -15
+    ],
+    "bounds": [
+      [
+        21.978906,
+        -18.041504
+      ],
+      [
+        33.661523,
+        -8.193652
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ZM",
+    "population": "17.9 Million",
+    "area": "752,612 km²",
+    "gdp": "$23.3 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Zambian kwacha (ZK)"
+  },
+  {
+    "iso3": "ZWE",
+    "name": "Zimbabwe",
+    "capital": "Harare",
+    "coordinates": [
+      30,
+      -20
+    ],
+    "bounds": [
+      [
+        25.224023,
+        -22.402051
+      ],
+      [
+        33.006738,
+        -15.643066
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "ZW",
+    "population": "14.6 Million",
+    "area": "390,757 km²",
+    "gdp": "$21.4 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan"
+    ],
+    "currency": "Botswana pula (P)"
+  },
+  {
+    "iso3": "MNP",
+    "name": "Northern Mariana Islands",
+    "capital": "Saipan",
+    "coordinates": [
+      145.49,
+      16.46
+    ],
+    "bounds": [
+      [
+        145.152148,
+        14.111328
+      ],
+      [
+        145.835449,
+        18.806787
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "MP",
+    "population": "49,800",
+    "area": "464 km²",
+    "gdp": "$1.1 Billion",
+    "utcOffset": "UTC+10:00",
+    "languages": [
+      "English",
+      "Chamorro",
+      "Carolinian"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "VIR",
+    "name": "U.S. Virgin Islands",
+    "capital": "Charlotte Amalie",
+    "coordinates": [
+      -64.8,
+      18.04
+    ],
+    "bounds": [
+      [
+        -65.023633,
+        17.701709
+      ],
+      [
+        -64.580469,
+        18.385205
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "VI",
+    "population": "87,000",
+    "area": "347 km²",
+    "gdp": "$4.4 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "GUM",
+    "name": "Guam",
+    "capital": "Hagåtña",
+    "coordinates": [
+      144.8,
+      13.44
+    ],
+    "bounds": [
+      [
+        144.649316,
+        13.25752
+      ],
+      [
+        144.94082,
+        13.622363
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "GU",
+    "population": "172,000",
+    "area": "549 km²",
+    "gdp": "$6.9 Billion",
+    "utcOffset": "UTC+10:00",
+    "languages": [
+      "English",
+      "Chamorro"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "ASM",
+    "name": "American Samoa",
+    "capital": "Pago Pago",
+    "coordinates": [
+      -170.69,
+      -14.31
+    ],
+    "bounds": [
+      [
+        -170.820508,
+        -14.359766
+      ],
+      [
+        -170.568115,
+        -14.257422
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "AS",
+    "population": "44,000",
+    "area": "199 km²",
+    "gdp": "$871 Million",
+    "utcOffset": "UTC-11:00",
+    "languages": [
+      "Samoan",
+      "English"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "PRI",
+    "name": "Puerto Rico",
+    "capital": "San Juan",
+    "coordinates": [
+      -66.62,
+      18.23
+    ],
+    "bounds": [
+      [
+        -67.937061,
+        17.947266
+      ],
+      [
+        -65.294873,
+        18.522168
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "PR",
+    "population": "3.2 Million",
+    "area": "9,104 km²",
+    "gdp": "$118 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Spanish",
+      "English"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "SGS",
+    "name": "South Georgia and the South Sandwich Islands",
+    "capital": "King Edward Point",
+    "coordinates": [
+      -32.14,
+      -56.24
+    ],
+    "bounds": [
+      [
+        -38.017432,
+        -58.492285
+      ],
+      [
+        -26.259863,
+        -53.984082
+      ]
+    ],
+    "continent": "Antarctica",
+    "flagCode": "GS",
+    "population": "30 (Research Staff)",
+    "area": "3,903 km²",
+    "gdp": "Sub-Antarctic Wildlife Sanctuary",
+    "utcOffset": "UTC-02:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Pound sterling (£)"
+  },
+  {
+    "iso3": "IOT",
+    "name": "British Indian Ocean Territory",
+    "capital": "Diego Garcia",
+    "coordinates": [
+      72.42,
+      -7.33
+    ],
+    "bounds": [
+      [
+        72.349707,
+        -7.435352
+      ],
+      [
+        72.498535,
+        -7.22041
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "IO",
+    "population": "3,000",
+    "area": "60 km²",
+    "gdp": "Military & Conservation Base",
+    "utcOffset": "UTC+06:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Pound sterling (£) / US dollar ($)"
+  },
+  {
+    "iso3": "SHN",
+    "name": "Saint Helena, Ascension & Tristan da Cunha",
+    "capital": "Jamestown",
+    "coordinates": [
+      -10.04,
+      -11.94
+    ],
+    "bounds": [
+      [
+        -14.414941,
+        -16.004004
+      ],
+      [
+        -5.659717,
+        -7.882617
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SH",
+    "population": "5,600",
+    "area": "394 km²",
+    "gdp": "$52 Million",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Saint Helena pound (£)"
+  },
+  {
+    "iso3": "PCN",
+    "name": "Pitcairn Islands",
+    "capital": "Adamstown",
+    "coordinates": [
+      -128.32,
+      -24.37
+    ],
+    "bounds": [
+      [
+        -128.350195,
+        -24.412598
+      ],
+      [
+        -128.290088,
+        -24.323242
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "PN",
+    "population": "47",
+    "area": "47 km²",
+    "gdp": "$220,000",
+    "utcOffset": "UTC-08:00",
+    "languages": [
+      "English",
+      "Pitkern"
+    ],
+    "currency": "New Zealand dollar ($)"
+  },
+  {
+    "iso3": "AIA",
+    "name": "Anguilla",
+    "capital": "The Valley",
+    "coordinates": [
+      -63.07,
+      18.22
+    ],
+    "bounds": [
+      [
+        -63.16001,
+        18.171387
+      ],
+      [
+        -62.97959,
+        18.269727
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "AI",
+    "population": "15,900",
+    "area": "91 km²",
+    "gdp": "$440 Million",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "East Caribbean dollar (EC$)"
+  },
+  {
+    "iso3": "FLK",
+    "name": "Falkland Islands",
+    "capital": "Stanley",
+    "coordinates": [
+      -59.47,
+      -51.79
+    ],
+    "bounds": [
+      [
+        -61.14502,
+        -52.308008
+      ],
+      [
+        -57.791797,
+        -51.269922
+      ]
+    ],
+    "continent": "South America",
+    "flagCode": "FK",
+    "population": "3,660",
+    "area": "12,173 km²",
+    "gdp": "$285 Million",
+    "utcOffset": "UTC-03:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Falkland Islands pound (£)"
+  },
+  {
+    "iso3": "CYM",
+    "name": "Cayman Islands",
+    "capital": "George Town",
+    "coordinates": [
+      -80.58,
+      19.52
+    ],
+    "bounds": [
+      [
+        -81.419092,
+        19.271875
+      ],
+      [
+        -79.742285,
+        19.765723
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "KY",
+    "population": "71,000",
+    "area": "264 km²",
+    "gdp": "$6.8 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Cayman Islands dollar ($)"
+  },
+  {
+    "iso3": "BMU",
+    "name": "Bermuda",
+    "capital": "Hamilton",
+    "coordinates": [
+      -64.77,
+      32.32
+    ],
+    "bounds": [
+      [
+        -64.862842,
+        32.259619
+      ],
+      [
+        -64.668311,
+        32.386914
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "BM",
+    "population": "64,000",
+    "area": "53 km²",
+    "gdp": "$7.8 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Bermudian dollar ($)"
+  },
+  {
+    "iso3": "VGB",
+    "name": "British Virgin Islands",
+    "capital": "Road Town",
+    "coordinates": [
+      -64.48,
+      18.58
+    ],
+    "bounds": [
+      [
+        -64.695117,
+        18.399121
+      ],
+      [
+        -64.273584,
+        18.752686
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "VG",
+    "population": "31,500",
+    "area": "151 km²",
+    "gdp": "$1.5 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "TCA",
+    "name": "Turks and Caicos Islands",
+    "capital": "Cockburn Town",
+    "coordinates": [
+      -71.99,
+      21.85
+    ],
+    "bounds": [
+      [
+        -72.342383,
+        21.751709
+      ],
+      [
+        -71.636914,
+        21.951904
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "TC",
+    "population": "46,000",
+    "area": "948 km²",
+    "gdp": "$1.4 Billion",
+    "utcOffset": "UTC-05:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "US dollar ($)"
+  },
+  {
+    "iso3": "MSR",
+    "name": "Montserrat",
+    "capital": "Brades (De facto) / Plymouth",
+    "coordinates": [
+      -62.19,
+      16.75
+    ],
+    "bounds": [
+      [
+        -62.223047,
+        16.681201
+      ],
+      [
+        -62.148438,
+        16.80957
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "MS",
+    "population": "4,400",
+    "area": "102 km²",
+    "gdp": "$72 Million",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "East Caribbean dollar (EC$)"
+  },
+  {
+    "iso3": "JEY",
+    "name": "Jersey",
+    "capital": "Saint Helier",
+    "coordinates": [
+      -2.12,
+      49.22
+    ],
+    "bounds": [
+      [
+        -2.23584,
+        49.169824
+      ],
+      [
+        -2.009912,
+        49.266357
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "JE",
+    "population": "103,000",
+    "area": "118 km²",
+    "gdp": "$7.1 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "English",
+      "Jèrriais",
+      "French"
+    ],
+    "currency": "Jersey pound (£)"
+  },
+  {
+    "iso3": "GGY",
+    "name": "Guernsey",
+    "capital": "Saint Peter Port",
+    "coordinates": [
+      -2.58,
+      49.47
+    ],
+    "bounds": [
+      [
+        -2.646143,
+        49.428711
+      ],
+      [
+        -2.512305,
+        49.506592
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "GG",
+    "population": "64,000",
+    "area": "78 km²",
+    "gdp": "$4.2 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "English",
+      "Guernésiais",
+      "French"
+    ],
+    "currency": "Guernsey pound (£)"
+  },
+  {
+    "iso3": "IMN",
+    "name": "Isle of Man",
+    "capital": "Douglas",
+    "coordinates": [
+      -4.56,
+      54.23
+    ],
+    "bounds": [
+      [
+        -4.785352,
+        54.058691
+      ],
+      [
+        -4.337988,
+        54.407178
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "IM",
+    "population": "84,500",
+    "area": "572 km²",
+    "gdp": "$7.4 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "English",
+      "Manx"
+    ],
+    "currency": "Manx pound (£)"
+  },
+  {
+    "iso3": "TWN",
+    "name": "Taiwan",
+    "capital": "Taipei",
+    "coordinates": [
+      120.11,
+      23.6
+    ],
+    "bounds": [
+      [
+        118.287305,
+        21.925
+      ],
+      [
+        121.929004,
+        25.276904
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "TW",
+    "population": "23.4 Million",
+    "area": "36,197 km²",
+    "gdp": "$790 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Mandarin Chinese",
+      "Taiwanese Hokkien",
+      "Hakka"
+    ],
+    "currency": "New Taiwan dollar (NT$)"
+  },
+  {
+    "iso3": "SOL",
+    "name": "Somaliland",
+    "capital": "Hargeisa",
+    "coordinates": [
+      45.8,
+      9.75
+    ],
+    "bounds": [
+      [
+        42.656445,
+        7.99707
+      ],
+      [
+        48.938574,
+        11.499805
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "SO",
+    "population": "5.7 Million",
+    "area": "177,000 km²",
+    "gdp": "$3.5 Billion",
+    "utcOffset": "UTC+03:00",
+    "languages": [
+      "Somali",
+      "Arabic",
+      "English"
+    ],
+    "currency": "Somaliland shilling (Sl.Sh)"
+  },
+  {
+    "iso3": "NIU",
+    "name": "Niue",
+    "capital": "Alofi",
+    "coordinates": [
+      -169.87,
+      -19.05
+    ],
+    "bounds": [
+      [
+        -169.94834,
+        -19.137891
+      ],
+      [
+        -169.793408,
+        -18.966016
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "NU",
+    "population": "1,930",
+    "area": "261 km²",
+    "gdp": "$32 Million",
+    "utcOffset": "UTC-11:00",
+    "languages": [
+      "Niuean",
+      "English"
+    ],
+    "currency": "New Zealand dollar ($)"
+  },
+  {
+    "iso3": "COK",
+    "name": "Cook Islands",
+    "capital": "Avarua",
+    "coordinates": [
+      -159.79,
+      -21.22
+    ],
+    "bounds": [
+      [
+        -159.84248,
+        -21.249512
+      ],
+      [
+        -159.736865,
+        -21.186426
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "CK",
+    "population": "17,000",
+    "area": "236 km²",
+    "gdp": "$380 Million",
+    "utcOffset": "UTC-10:00",
+    "languages": [
+      "English",
+      "Cook Islands Māori"
+    ],
+    "currency": "New Zealand dollar ($)"
+  },
+  {
+    "iso3": "ABW",
+    "name": "Aruba",
+    "capital": "Oranjestad",
+    "coordinates": [
+      -69.98,
+      12.52
+    ],
+    "bounds": [
+      [
+        -70.066113,
+        12.422998
+      ],
+      [
+        -69.895703,
+        12.614111
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "AW",
+    "population": "106,000",
+    "area": "180 km²",
+    "gdp": "$3.5 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Dutch",
+      "Papiamento"
+    ],
+    "currency": "Aruban florin (Afl.)"
+  },
+  {
+    "iso3": "CUW",
+    "name": "Curaçao",
+    "capital": "Willemstad",
+    "coordinates": [
+      -68.95,
+      12.21
+    ],
+    "bounds": [
+      [
+        -69.158887,
+        12.045459
+      ],
+      [
+        -68.751074,
+        12.380273
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "CW",
+    "population": "155,000",
+    "area": "444 km²",
+    "gdp": "$3.1 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Dutch",
+      "Papiamento",
+      "English"
+    ],
+    "currency": "Netherlands Antillean guilder (ƒ)"
+  },
+  {
+    "iso3": "SAH",
+    "name": "Western Sahara",
+    "capital": "El Aaiún",
+    "coordinates": [
+      -12.89,
+      24.23
+    ],
+    "bounds": [
+      [
+        -17.098779,
+        20.806152
+      ],
+      [
+        -8.682129,
+        27.656445
+      ]
+    ],
+    "continent": "Africa",
+    "flagCode": "EH",
+    "population": "612,000",
+    "area": "266,000 km²",
+    "gdp": "$907 Million",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Arabic",
+      "Hassaniya Arabic",
+      "Spanish"
+    ],
+    "currency": "Moroccan dirham (MAD)"
+  },
+  {
+    "iso3": "KOS",
+    "name": "Kosovo",
+    "capital": "Pristina",
+    "coordinates": [
+      20.89,
+      42.56
+    ],
+    "bounds": [
+      [
+        20.029492,
+        41.853809
+      ],
+      [
+        21.75293,
+        43.261084
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "XK",
+    "population": "1.8 Million",
+    "area": "10,887 km²",
+    "gdp": "$10.5 Billion",
+    "utcOffset": "UTC+01:00",
+    "languages": [
+      "Albanian",
+      "Serbian"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "PSX",
+    "name": "Palestine",
+    "capital": "Jerusalem / Ramallah",
+    "coordinates": [
+      34.89,
+      31.87
+    ],
+    "bounds": [
+      [
+        34.198145,
+        31.208301
+      ],
+      [
+        35.57207,
+        32.534424
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "PS",
+    "population": "5.4 Million",
+    "area": "6,020 km²",
+    "gdp": "$19.1 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Arabic"
+    ],
+    "currency": "Israeli new shekel (₪) / Jordanian dinar (JD)"
+  },
+  {
+    "iso3": "SPM",
+    "name": "Saint Pierre and Miquelon",
+    "capital": "Saint-Pierre",
+    "coordinates": [
+      -56.26,
+      46.93
+    ],
+    "bounds": [
+      [
+        -56.386914,
+        46.752832
+      ],
+      [
+        -56.137354,
+        47.098975
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "PM",
+    "population": "5,800",
+    "area": "242 km²",
+    "gdp": "$260 Million",
+    "utcOffset": "UTC-03:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "WLF",
+    "name": "Wallis and Futuna",
+    "capital": "Mata-Utu",
+    "coordinates": [
+      -177.16,
+      -13.77
+    ],
+    "bounds": [
+      [
+        -178.194385,
+        -14.324902
+      ],
+      [
+        -176.128076,
+        -13.22168
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "WF",
+    "population": "11,500",
+    "area": "142 km²",
+    "gdp": "$210 Million",
+    "utcOffset": "UTC+12:00",
+    "languages": [
+      "French",
+      "Wallisian",
+      "Futunan"
+    ],
+    "currency": "CFP franc (₣)"
+  },
+  {
+    "iso3": "MAF",
+    "name": "Saint Martin",
+    "capital": "Marigot",
+    "coordinates": [
+      -63.07,
+      18.09
+    ],
+    "bounds": [
+      [
+        -63.123047,
+        18.068945
+      ],
+      [
+        -63.009424,
+        18.115332
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "MF",
+    "population": "32,000",
+    "area": "53 km²",
+    "gdp": "$620 Million",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "BLM",
+    "name": "Saint Barthélemy",
+    "capital": "Gustavia",
+    "coordinates": [
+      -62.84,
+      17.9
+    ],
+    "bounds": [
+      [
+        -62.875439,
+        17.875195
+      ],
+      [
+        -62.799707,
+        17.922266
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "BL",
+    "population": "10,900",
+    "area": "25 km²",
+    "gdp": "$450 Million",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "PYF",
+    "name": "French Polynesia",
+    "capital": "Papeete",
+    "coordinates": [
+      -143.9,
+      -14.83
+    ],
+    "bounds": [
+      [
+        -151.512402,
+        -20.875879
+      ],
+      [
+        -136.293896,
+        -8.781543
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "PF",
+    "population": "281,000",
+    "area": "4,167 km²",
+    "gdp": "$6.1 Billion",
+    "utcOffset": "UTC-10:00",
+    "languages": [
+      "French",
+      "Tahitian"
+    ],
+    "currency": "CFP franc (₣)"
+  },
+  {
+    "iso3": "NCL",
+    "name": "New Caledonia",
+    "capital": "Nouméa",
+    "coordinates": [
+      164.03,
+      -20.89
+    ],
+    "bounds": [
+      [
+        159.928223,
+        -22.661133
+      ],
+      [
+        168.139063,
+        -19.114648
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "NC",
+    "population": "271,000",
+    "area": "18,576 km²",
+    "gdp": "$9.6 Billion",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "French",
+      "Kanak languages"
+    ],
+    "currency": "CFP franc (₣)"
+  },
+  {
+    "iso3": "ATF",
+    "name": "French Southern and Antarctic Lands",
+    "capital": "Port-aux-Français (Kerguelen)",
+    "coordinates": [
+      61.11,
+      -48.02
+    ],
+    "bounds": [
+      [
+        51.659277,
+        -49.709863
+      ],
+      [
+        70.555469,
+        -46.326855
+      ]
+    ],
+    "continent": "Antarctica",
+    "flagCode": "TF",
+    "population": "140 (Researchers)",
+    "area": "7,747 km²",
+    "gdp": "French Sub-Antarctic Nature Reserve",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "French"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "ALD",
+    "name": "Åland Islands",
+    "capital": "Mariehamn",
+    "coordinates": [
+      20.07,
+      60.21
+    ],
+    "bounds": [
+      [
+        19.519043,
+        60.01167
+      ],
+      [
+        20.611328,
+        60.405811
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "AX",
+    "population": "30,500",
+    "area": "1,580 km²",
+    "gdp": "$1.6 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Swedish"
+    ],
+    "currency": "Euro (€)"
+  },
+  {
+    "iso3": "GRL",
+    "name": "Greenland",
+    "capital": "Nuuk",
+    "coordinates": [
+      -42.12,
+      71.71
+    ],
+    "bounds": [
+      [
+        -72.818066,
+        59.815479
+      ],
+      [
+        -11.425537,
+        83.599609
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "GL",
+    "population": "56,600",
+    "area": "2,166,086 km²",
+    "gdp": "$3.2 Billion",
+    "utcOffset": "UTC-02:00",
+    "languages": [
+      "Greenlandic (Kalaallisut)",
+      "Danish"
+    ],
+    "currency": "Danish krone (kr)"
+  },
+  {
+    "iso3": "FRO",
+    "name": "Faroe Islands",
+    "capital": "Tórshavn",
+    "coordinates": [
+      -6.91,
+      61.88
+    ],
+    "bounds": [
+      [
+        -7.422607,
+        61.414307
+      ],
+      [
+        -6.406055,
+        62.355664
+      ]
+    ],
+    "continent": "Europe",
+    "flagCode": "FO",
+    "population": "54,600",
+    "area": "1,399 km²",
+    "gdp": "$3.9 Billion",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "Faroese",
+      "Danish"
+    ],
+    "currency": "Faroese króna (kr)"
+  },
+  {
+    "iso3": "CYN",
+    "name": "Northern Cyprus",
+    "capital": "North Nicosia",
+    "coordinates": [
+      33.63,
+      35.33
+    ],
+    "bounds": [
+      [
+        32.712695,
+        35.000342
+      ],
+      [
+        34.556055,
+        35.662061
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "CY",
+    "population": "382,000",
+    "area": "3,355 km²",
+    "gdp": "$4.2 Billion",
+    "utcOffset": "UTC+02:00",
+    "languages": [
+      "Turkish"
+    ],
+    "currency": "Turkish lira (₺)"
+  },
+  {
+    "iso3": "MAC",
+    "name": "Macao",
+    "capital": "Macao",
+    "coordinates": [
+      113.51,
+      22.22
+    ],
+    "bounds": [
+      [
+        113.478906,
+        22.195557
+      ],
+      [
+        113.548145,
+        22.245947
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "MO",
+    "population": "686,000",
+    "area": "33 km²",
+    "gdp": "$47.1 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Cantonese",
+      "Portuguese",
+      "Mandarin"
+    ],
+    "currency": "Macanese pataca (MOP$)"
+  },
+  {
+    "iso3": "HKG",
+    "name": "Hong Kong",
+    "capital": "Hong Kong",
+    "coordinates": [
+      114.09,
+      22.38
+    ],
+    "bounds": [
+      [
+        113.838867,
+        22.195166
+      ],
+      [
+        114.335254,
+        22.56499
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "HK",
+    "population": "7.5 Million",
+    "area": "1,114 km²",
+    "gdp": "$382 Billion",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "Cantonese",
+      "English",
+      "Mandarin"
+    ],
+    "currency": "Hong Kong dollar (HK$)"
+  },
+  {
+    "iso3": "IOA",
+    "name": "Australian Indian Ocean Territories",
+    "capital": "Flying Fish Cove (Christmas Island)",
+    "coordinates": [
+      101.28,
+      -11.32
+    ],
+    "bounds": [
+      [
+        96.825879,
+        -12.199805
+      ],
+      [
+        105.725391,
+        -10.430664
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "CX",
+    "population": "2,400",
+    "area": "149 km²",
+    "gdp": "$85 Million",
+    "utcOffset": "UTC+07:00",
+    "languages": [
+      "English",
+      "Malay",
+      "Mandarin"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "HMD",
+    "name": "Heard Island and McDonald Islands",
+    "capital": "Atlas Cove (Uninhabited)",
+    "coordinates": [
+      73.54,
+      -53.08
+    ],
+    "bounds": [
+      [
+        73.251172,
+        -53.18457
+      ],
+      [
+        73.837793,
+        -52.966309
+      ]
+    ],
+    "continent": "Antarctica",
+    "flagCode": "HM",
+    "population": "0 (UNESCO World Heritage)",
+    "area": "372 km²",
+    "gdp": "Protected Marine & Volcanic Reserve",
+    "utcOffset": "UTC+05:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "NFK",
+    "name": "Norfolk Island",
+    "capital": "Kingston",
+    "coordinates": [
+      167.95,
+      -29.06
+    ],
+    "bounds": [
+      [
+        167.906152,
+        -29.096289
+      ],
+      [
+        167.99043,
+        -29.013965
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "NF",
+    "population": "2,188",
+    "area": "35 km²",
+    "gdp": "$80 Million",
+    "utcOffset": "UTC+11:00",
+    "languages": [
+      "English",
+      "Norfuk"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "ATC",
+    "name": "Ashmore and Cartier Islands",
+    "capital": "West Island (Marine Reserve)",
+    "coordinates": [
+      123.58,
+      -12.43
+    ],
+    "bounds": [
+      [
+        123.572461,
+        -12.435938
+      ],
+      [
+        123.595215,
+        -12.423926
+      ]
+    ],
+    "continent": "Oceania",
+    "flagCode": "AU",
+    "population": "0 (Protected Marine Reserve)",
+    "area": "5 km²",
+    "gdp": "Commonwealth Marine Reserve",
+    "utcOffset": "UTC+08:00",
+    "languages": [
+      "English"
+    ],
+    "currency": "Australian dollar ($)"
+  },
+  {
+    "iso3": "KAS",
+    "name": "Siachen Glacier",
+    "capital": "High-Altitude Himalayan Glacier",
+    "coordinates": [
+      77.28,
+      35.39
+    ],
+    "bounds": [
+      [
+        76.766895,
+        35.109912
+      ],
+      [
+        77.799414,
+        35.661719
+      ]
+    ],
+    "continent": "Asia",
+    "flagCode": "IN",
+    "population": "6,000 (High-Altitude Outposts)",
+    "area": "700 km²",
+    "gdp": "High-Altitude Himalayan Region",
+    "utcOffset": "UTC+05:30",
+    "languages": [
+      "Hindi",
+      "Ladakhi",
+      "Urdu",
+      "English"
+    ],
+    "currency": "Indian rupee (₹)"
+  },
+  {
+    "iso3": "ATA",
+    "name": "Antarctica",
+    "capital": "McMurdo Station (Research Hub)",
+    "coordinates": [
+      0,
+      -72.76
+    ],
+    "bounds": [
+      [
+        -180,
+        -85
+      ],
+      [
+        180,
+        -60.520898
+      ]
+    ],
+    "continent": "Antarctica",
+    "flagCode": "AQ",
+    "population": "4,500 (Seasonal Researchers)",
+    "area": "14,200,000 km²",
+    "gdp": "International Scientific Treaty Territory",
+    "utcOffset": "UTC+00:00",
+    "languages": [
+      "International Research Languages"
+    ],
+    "currency": "Antarctic Treaty Territory"
+  },
+  {
+    "iso3": "SXM",
+    "name": "Sint Maarten",
+    "capital": "Philipsburg",
+    "coordinates": [
+      -63.07,
+      18.04
+    ],
+    "bounds": [
+      [
+        -63.124707,
+        18.019189
+      ],
+      [
+        -63.011182,
+        18.068945
+      ]
+    ],
+    "continent": "North America",
+    "flagCode": "SX",
+    "population": "44,000",
+    "area": "34 km²",
+    "gdp": "$1.6 Billion",
+    "utcOffset": "UTC-04:00",
+    "languages": [
+      "Dutch",
+      "English"
+    ],
+    "currency": "Netherlands Antillean guilder (ƒ)"
+  }
+]

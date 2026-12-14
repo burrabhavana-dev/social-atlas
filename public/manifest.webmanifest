@@ -1,0 +1,16 @@
+{
+  "name": "Social & Political World Atlas",
+  "short_name": "Social Atlas",
+  "description": "Explore 195 sovereign countries, 3D Solar System, global alliances, time zones, and printable A4 study sheets.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

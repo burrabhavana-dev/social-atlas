@@ -1,0 +1,3297 @@
+{
+  "AFG": {
+    "bird": {
+      "name": "Golden eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/330px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "kabuli palaw"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Afghanistan",
+      "image": "https://flagcdn.com/w160/af.png"
+    }
+  },
+  "ALB": {
+    "bird": {
+      "name": "Golden eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/330px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "tavë kosi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tav%C3%AB_kosi.jpg/330px-Tav%C3%AB_kosi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Albania",
+      "image": "https://flagcdn.com/w160/al.png"
+    },
+    "anthem": "Aleksandër Stavre Drenova"
+  },
+  "DZA": {
+    "food": {
+      "name": "couscous",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Algeria",
+      "image": "https://flagcdn.com/w160/dz.png"
+    },
+    "anthem": "Moufdi Zakaria"
+  },
+  "AND": {
+    "food": {
+      "name": "escudella i carn d'olla"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Andorra",
+      "image": "https://flagcdn.com/w160/ad.png"
+    },
+    "anthem": "Enric Marfany Bons"
+  },
+  "AGO": {
+    "bird": {
+      "name": "Red-crested turaco",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/RedcrestedTuraco.jpg/330px-RedcrestedTuraco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "moamba de galinha"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Angola",
+      "image": "https://flagcdn.com/w160/ao.png"
+    },
+    "anthem": "Manuel Rui Alves Monteiro"
+  },
+  "ATG": {
+    "bird": {
+      "name": "Magnificent frigatebird",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg/330px-Fregata_magnificens_-Galapagos%2C_Ecuador_-male-8_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "fungee",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/COO_COOO.jpg/330px-COO_COOO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Antigua and Barbuda",
+      "image": "https://flagcdn.com/w160/ag.png"
+    },
+    "anthem": "Novelle Richards"
+  },
+  "ARG": {
+    "bird": {
+      "name": "Rufous hornero",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Rufous_hornero_%28Furnarius_rufus%29_Colonia_%28cropped%29.jpg/330px-Rufous_hornero_%28Furnarius_rufus%29_Colonia_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "asado",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Asado_2005.jpg/330px-Asado_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Argentina",
+      "image": "https://flagcdn.com/w160/ar.png"
+    },
+    "anthem": "Vicente López y Planes"
+  },
+  "ARM": {
+    "food": {
+      "name": "khorovats",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Barbecue_Armenian.jpg/330px-Barbecue_Armenian.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Armenia",
+      "image": "https://flagcdn.com/w160/am.png"
+    },
+    "anthem": "Mikael Nalbandian"
+  },
+  "AUS": {
+    "bird": {
+      "name": "Emu",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Emu_1_-_Tidbinbilla.jpg/330px-Emu_1_-_Tidbinbilla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "roast lamb",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamb_meat_%281%29.jpg/330px-Lamb_meat_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Australia",
+      "image": "https://flagcdn.com/w160/au.png"
+    },
+    "anthem": "Peter Dodds McCormick"
+  },
+  "AUT": {
+    "bird": {
+      "name": "Eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eagles_together.jpg/330px-Eagles_together.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Wiener schnitzel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Wiener-Schnitzel02.jpg/330px-Wiener-Schnitzel02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Austria",
+      "image": "https://flagcdn.com/w160/at.png"
+    },
+    "anthem": "(as instrumental)  (with lyrics)"
+  },
+  "AZE": {
+    "food": {
+      "name": "dolma",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Speca_te_mbushura_me_mish.JPG/330px-Speca_te_mbushura_me_mish.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Azerbaijan",
+      "image": "https://flagcdn.com/w160/az.png"
+    },
+    "anthem": "Ahmed Javad"
+  },
+  "BHS": {
+    "bird": {
+      "name": "American flamingo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/American_Flamingo_JG.jpg/330px-American_Flamingo_JG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "crack conch",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Queen_Conch_%28Lobatus_gigas%29.jpg/330px-Queen_Conch_%28Lobatus_gigas%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bahamas",
+      "image": "https://flagcdn.com/w160/bs.png"
+    }
+  },
+  "BHR": {
+    "bird": {
+      "name": "White-eared bulbul",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Pycnonotus_leucotis_1.jpg/330px-Pycnonotus_leucotis_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "kabsa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Machboos_%28cropped%29.JPG/330px-Machboos_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bahrain",
+      "image": "https://flagcdn.com/w160/bh.png"
+    },
+    "anthem": "(music only) (original) (current)"
+  },
+  "BGD": {
+    "bird": {
+      "name": "oriental magpie-robin",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Oriental_magpie-robin_%28Copsychus_saularis_ceylonensis%29_male.jpg/330px-Oriental_magpie-robin_%28Copsychus_saularis_ceylonensis%29_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ilish",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/BHilsa123.jpg/330px-BHilsa123.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bangladesh",
+      "image": "https://flagcdn.com/w160/bd.png"
+    },
+    "anthem": "(provisional) (official)"
+  },
+  "BRB": {
+    "food": {
+      "name": "cou-cou",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/COO_COOO.jpg/330px-COO_COOO.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Barbados",
+      "image": "https://flagcdn.com/w160/bb.png"
+    },
+    "anthem": "Irving Burgie"
+  },
+  "BLR": {
+    "bird": {
+      "name": "White stork",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/330px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "draniki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Latkas.jpg/330px-Latkas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Belarus",
+      "image": "https://flagcdn.com/w160/by.png"
+    },
+    "anthem": "(music) (with current lyrics)"
+  },
+  "BEL": {
+    "bird": {
+      "name": "Common kestrel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Common_kestrel_falco_tinnunculus.jpg/330px-Common_kestrel_falco_tinnunculus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "frites",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/French_Fries.JPG/330px-French_Fries.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Belgium",
+      "image": "https://flagcdn.com/w160/be.png"
+    },
+    "anthem": "Jenneval"
+  },
+  "BLZ": {
+    "bird": {
+      "name": "Keel-billed toucan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Keel-billed_toucan_%28Ramphastos_sulfuratus_sulfuratus%29_on_foxtail_palm_%28Wodyetia_bifurcata%29_Cayo.jpg/330px-Keel-billed_toucan_%28Ramphastos_sulfuratus_sulfuratus%29_on_foxtail_palm_%28Wodyetia_bifurcata%29_Cayo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "rice and beans",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Rice_and_beans%2C_Hotel_in_Itatiaia.jpeg/330px-Rice_and_beans%2C_Hotel_in_Itatiaia.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Belize",
+      "image": "https://flagcdn.com/w160/bz.png"
+    },
+    "anthem": "Samuel Alfred Haynes"
+  },
+  "BEN": {
+    "food": {
+      "name": "kuli-kuli",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kulikuli.jpg/330px-Kulikuli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Benin",
+      "image": "https://flagcdn.com/w160/bj.png"
+    }
+  },
+  "BTN": {
+    "bird": {
+      "name": "Common raven",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg/330px-Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ema datshi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ema_datshi%28Dry_red_chilli_version%29.jpg/330px-Ema_datshi%28Dry_red_chilli_version%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bhutan",
+      "image": "https://flagcdn.com/w160/bt.png"
+    },
+    "anthem": "Dasho Gyaldun Thinley"
+  },
+  "BOL": {
+    "bird": {
+      "name": "Andean condor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/330px-AndeanCondorMale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "salteñas"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bolivia",
+      "image": "https://flagcdn.com/w160/bo.png"
+    },
+    "anthem": "José Ignacio de Sanjinés"
+  },
+  "BIH": {
+    "food": {
+      "name": "Bosnian pot",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Bosanskilonac.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bosnia and Herzegovina",
+      "image": "https://flagcdn.com/w160/ba.png"
+    },
+    "anthem": "(de facto)  (de jure)"
+  },
+  "BWA": {
+    "bird": {
+      "name": "Kori bustard",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kori_bustard_%28Ardeotis_kori_kori%29_male.jpg/330px-Kori_bustard_%28Ardeotis_kori_kori%29_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "seswaa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Pounded_Beef_%28Seswaa%29.jpg/330px-Pounded_Beef_%28Seswaa%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Botswana",
+      "image": "https://flagcdn.com/w160/bw.png"
+    }
+  },
+  "BRA": {
+    "bird": {
+      "name": "Rufous-bellied thrush",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Turdus-rufiventris.jpg/330px-Turdus-rufiventris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "feijoada",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Feijoada_01.jpg/330px-Feijoada_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Brazil",
+      "image": "https://flagcdn.com/w160/br.png"
+    },
+    "anthem": "(lyrics adopted)"
+  },
+  "BRN": {
+    "food": {
+      "name": "ambuyat",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg/330px-Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Brunei",
+      "image": "https://flagcdn.com/w160/bn.png"
+    },
+    "anthem": "Pengiran Haji Mohamed Yusuf bin Abdul Rahim"
+  },
+  "BGR": {
+    "food": {
+      "name": "Shopska salad",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Chopska.jpg/330px-Chopska.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Bulgaria",
+      "image": "https://flagcdn.com/w160/bg.png"
+    },
+    "anthem": "Tsvetan Radoslavov"
+  },
+  "BFA": {
+    "food": {
+      "name": "riz gras",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Plat_de_riz_au_gras_plus_viande.jpg/330px-Plat_de_riz_au_gras_plus_viande.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Burkina Faso",
+      "image": "https://flagcdn.com/w160/bf.png"
+    },
+    "anthem": "Thomas Sankara"
+  },
+  "BDI": {
+    "food": {
+      "name": "boko boko",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Armenian_Harisa.JPG/330px-Armenian_Harisa.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Burundi",
+      "image": "https://flagcdn.com/w160/bi.png"
+    },
+    "anthem": "Jean-Baptiste Ntahokaja and others"
+  },
+  "KHM": {
+    "bird": {
+      "name": "Giant ibis",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/ThaumantibisGiganteaGronvold.jpg/330px-ThaumantibisGiganteaGronvold.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "fish amok",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fish_Amok_with_Rice.jpg/330px-Fish_Amok_with_Rice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Cambodia",
+      "image": "https://flagcdn.com/w160/kh.png"
+    },
+    "anthem": "Chuon Nat"
+  },
+  "CMR": {
+    "food": {
+      "name": "ndolé",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ndol%C3%A8_%C3%A0_la_viande%2C_morue_et_crevettes.jpg/330px-Ndol%C3%A8_%C3%A0_la_viande%2C_morue_et_crevettes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Cameroon",
+      "image": "https://flagcdn.com/w160/cm.png"
+    },
+    "anthem": "(French version)  (English version)"
+  },
+  "CAN": {
+    "bird": {
+      "name": "Canada jay",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Perisoreus_canadensis_mercier2.jpg/330px-Perisoreus_canadensis_mercier2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "poutine",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Food_at_WIkimanian_2017_02.jpg/330px-Food_at_WIkimanian_2017_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Canada",
+      "image": "https://flagcdn.com/w160/ca.png"
+    },
+    "anthem": "Adolphe-Basile Routhier"
+  },
+  "CPV": {
+    "food": {
+      "name": "cachupa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cachupa_2.jpg/330px-Cachupa_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Cape Verde",
+      "image": "https://flagcdn.com/w160/cv.png"
+    },
+    "anthem": "Amílcar Spencer Lopes"
+  },
+  "CAF": {
+    "food": {
+      "name": "cassava",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg/330px-Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Central African Republic",
+      "image": "https://flagcdn.com/w160/cf.png"
+    },
+    "anthem": "Barthélémy Boganda"
+  },
+  "TCD": {
+    "food": {
+      "name": "boule",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kissar_%C3%A0_base_du_mil.jpg/330px-Kissar_%C3%A0_base_du_mil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Chad",
+      "image": "https://flagcdn.com/w160/td.png"
+    },
+    "anthem": "Louis Gidrol"
+  },
+  "CHL": {
+    "bird": {
+      "name": "Andean condor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/330px-AndeanCondorMale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "empanada",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tapa_de_empanadillitas.JPG/330px-Tapa_de_empanadillitas.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Chile",
+      "image": "https://flagcdn.com/w160/cl.png"
+    },
+    "anthem": "Eusebio Lillo"
+  },
+  "CHN": {
+    "bird": {
+      "name": "Red-crowned crane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Grus_japonensis_-Hokkaido%2C_Japan_-several-8_%281%29.jpg/330px-Grus_japonensis_-Hokkaido%2C_Japan_-several-8_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Peking duck",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Peking_Duck%2C_2014_%2802%29.jpg/330px-Peking_Duck%2C_2014_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of China",
+      "image": "https://flagcdn.com/w160/cn.png"
+    },
+    "anthem": "(provisional)1982 (official)2004 (constitutional)"
+  },
+  "COL": {
+    "bird": {
+      "name": "Andean condor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/330px-AndeanCondorMale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ajiaco",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ajiaco.jpg/330px-Ajiaco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Colombia",
+      "image": "https://flagcdn.com/w160/co.png"
+    },
+    "anthem": "Rafael Núñez"
+  },
+  "COM": {
+    "food": {
+      "name": "vanilla",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Vanilla_planifolia_%286998639597%29.jpg/330px-Vanilla_planifolia_%286998639597%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Comoros",
+      "image": "https://flagcdn.com/w160/km.png"
+    },
+    "anthem": "Said Hachim Sidi Abderemane"
+  },
+  "COG": {
+    "emblem": {
+      "name": "National Flag & Seal of Congo",
+      "image": "https://flagcdn.com/w160/cg.png"
+    }
+  },
+  "CRI": {
+    "bird": {
+      "name": "Clay-colored thrush",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Clay-coloured_thrush_%28Turdus_grayi_casius%29_2.jpg/330px-Clay-coloured_thrush_%28Turdus_grayi_casius%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "casado",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Casado_Tico.jpg/330px-Casado_Tico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Costa Rica",
+      "image": "https://flagcdn.com/w160/cr.png"
+    },
+    "anthem": "José María Zeledón Brenes"
+  },
+  "HRV": {
+    "bird": {
+      "name": "Common nightingale",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal_%28cropped%29.jpg/330px-Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "zagorski štrukli",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%C5%A0trukli_iz_Okrugljaka.jpg/330px-%C5%A0trukli_iz_Okrugljaka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Croatia",
+      "image": "https://flagcdn.com/w160/hr.png"
+    },
+    "anthem": "Antun Mihanović"
+  },
+  "CUB": {
+    "bird": {
+      "name": "Cuban trogon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Cuban_trogon_%28Priotelus_temnurus%29.JPG/330px-Cuban_trogon_%28Priotelus_temnurus%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ropa vieja",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/RealRopaVieja.jpg/330px-RealRopaVieja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Cuba",
+      "image": "https://flagcdn.com/w160/cu.png"
+    },
+    "anthem": "Perucho Figueredo"
+  },
+  "CYP": {
+    "food": {
+      "name": "souvla",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Souvla.jpg/330px-Souvla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Cyprus",
+      "image": "https://flagcdn.com/w160/cy.png"
+    },
+    "anthem": "Dionýsios Solomós"
+  },
+  "CZE": {
+    "bird": {
+      "name": "Common kingfisher",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alcedo_atthis_-England-8_%28cropped%29.jpg/330px-Alcedo_atthis_-England-8_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Czech Republic",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/330px-Flag_of_the_Czech_Republic.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Czechia",
+      "image": "https://flagcdn.com/w160/cz.png"
+    },
+    "anthem": "Josef Kajetán Tyl"
+  },
+  "DNK": {
+    "bird": {
+      "name": "Mute swan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/CygneVaires.jpg/330px-CygneVaires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "stegt flæsk",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Stegt_fl%C3%A6sk.jpg/330px-Stegt_fl%C3%A6sk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Denmark",
+      "image": "https://flagcdn.com/w160/dk.png"
+    },
+    "anthem": "Johannes Ewald"
+  },
+  "DJI": {
+    "food": {
+      "name": "skoudehkaris",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Somalicamelmeat.jpg/330px-Somalicamelmeat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Djibouti",
+      "image": "https://flagcdn.com/w160/dj.png"
+    },
+    "anthem": "Aden Elmi"
+  },
+  "DMA": {
+    "bird": {
+      "name": "Imperial amazon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Amazona_imperialis_-Roseau_-Dominica_-aviary-6a-3c.jpg/330px-Amazona_imperialis_-Roseau_-Dominica_-aviary-6a-3c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "mountain chicken"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Dominica",
+      "image": "https://flagcdn.com/w160/dm.png"
+    },
+    "anthem": "Wilfred Oscar Morgan Pond"
+  },
+  "DOM": {
+    "bird": {
+      "name": "Palmchat",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Cigua-palmera-ave-nacional-dominicana.jpg/330px-Cigua-palmera-ave-nacional-dominicana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "The New York Times",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/NYTimes-Page1-11-11-1918.jpg/330px-NYTimes-Page1-11-11-1918.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Dominican Republic",
+      "image": "https://flagcdn.com/w160/do.png"
+    },
+    "anthem": "Emilio Prud'Homme"
+  },
+  "COD": {
+    "food": {
+      "name": "Democratic Republic of the Congo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/330px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of DR Congo",
+      "image": "https://flagcdn.com/w160/cd.png"
+    },
+    "anthem": "Joseph Lutumba"
+  },
+  "ECU": {
+    "bird": {
+      "name": "Andean condor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/AndeanCondorMale.jpg/330px-AndeanCondorMale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "encebollado",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Semifinal_del_Campeonato_del_Encebollado_en_Esmeraldas_2015_%2818062294436%29.jpg/330px-Semifinal_del_Campeonato_del_Encebollado_en_Esmeraldas_2015_%2818062294436%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Ecuador",
+      "image": "https://flagcdn.com/w160/ec.png"
+    },
+    "anthem": "Juan León Mera"
+  },
+  "EGY": {
+    "bird": {
+      "name": "Steppe eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Steppe_Eagle_Portrait.jpg/330px-Steppe_Eagle_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ful medames",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ful_medames_%28arabic_meal%29.jpg/330px-Ful_medames_%28arabic_meal%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Egypt",
+      "image": "https://flagcdn.com/w160/eg.png"
+    },
+    "anthem": "(unofficial)  (official)"
+  },
+  "SLV": {
+    "bird": {
+      "name": "Turquoise-browed motmot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Turquoise-browed_motmot_%28Eumomota_superciliosa_apiaster%29_Copan_2.jpg/330px-Turquoise-browed_motmot_%28Eumomota_superciliosa_apiaster%29_Copan_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "pupusa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pupusas_El_Salvador_Centro_America.JPG/330px-Pupusas_El_Salvador_Centro_America.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of El Salvador",
+      "image": "https://flagcdn.com/w160/sv.png"
+    },
+    "anthem": "(de facto) (de jure)"
+  },
+  "GNQ": {
+    "food": {
+      "name": "Succotash",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Corn_%26_Beans_%2815392776377%29.jpg/330px-Corn_%26_Beans_%2815392776377%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Equatorial Guinea",
+      "image": "https://flagcdn.com/w160/gq.png"
+    },
+    "anthem": "Atanasio Ndongo Miyone"
+  },
+  "ERI": {
+    "bird": {
+      "name": "White-cheeked turaco",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tauraco_leucotis.jpg/330px-Tauraco_leucotis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "zigini",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ethiopian_wat.jpg/330px-Ethiopian_wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Eritrea",
+      "image": "https://flagcdn.com/w160/er.png"
+    },
+    "anthem": "Solomon Tsehaye Beraki"
+  },
+  "EST": {
+    "bird": {
+      "name": "Barn swallow",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rauchschwalbe_Hirundo_rustica.jpg/330px-Rauchschwalbe_Hirundo_rustica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "animal": {
+      "name": "Wolf",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/330px-Eurasian_wolf_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "kama",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kama.jpg/330px-Kama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Estonia",
+      "image": "https://flagcdn.com/w160/ee.png"
+    },
+    "anthem": "Johann Voldemar Jannsen"
+  },
+  "SWZ": {
+    "bird": {
+      "name": "Purple-crested turaco",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2832424422866%29.jpg/330px-Purple-crested_Turaco_%28Gallirex_porphyreolophus%29_%2832424422866%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Eswatini",
+      "image": "https://flagcdn.com/w160/sz.png"
+    },
+    "anthem": "Andrease Enoke Fanyana Simelane"
+  },
+  "ETH": {
+    "food": {
+      "name": "doro wat",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Ethiopian_wat.jpg/330px-Ethiopian_wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Ethiopia",
+      "image": "https://flagcdn.com/w160/et.png"
+    },
+    "anthem": "Dereje Melaku Mengesha"
+  },
+  "FJI": {
+    "food": {
+      "name": "kokoda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Poisson_cru_au_lait_de_coco.jpg/330px-Poisson_cru_au_lait_de_coco.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Fiji",
+      "image": "https://flagcdn.com/w160/fj.png"
+    },
+    "anthem": "Michael Francis Alexander Prescott"
+  },
+  "FIN": {
+    "bird": {
+      "name": "Whooper swan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cygnus_cygnus_Singschwan.jpg/330px-Cygnus_cygnus_Singschwan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "rye bread",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG/330px-Ruisleip%C3%A4-limppu_reik%C3%A4leip%C3%A4_reissumies_hapankorppu-1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Finland",
+      "image": "https://flagcdn.com/w160/fi.png"
+    },
+    "anthem": "Johan Ludvig Runeberg"
+  },
+  "FRA": {
+    "bird": {
+      "name": "Gallic rooster",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/M%C3%A9morial_des_soldats_et_marins_de_la_Charente-Inf%C3%A9rieure_%2816%29.JPG/330px-M%C3%A9morial_des_soldats_et_marins_de_la_Charente-Inf%C3%A9rieure_%2816%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "beef bourguignon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Beef_bourguignon_NYT.jpg/330px-Beef_bourguignon_NYT.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of France",
+      "image": "https://flagcdn.com/w160/fr.png"
+    },
+    "anthem": "Claude Joseph Rouget de Lisle"
+  },
+  "GAB": {
+    "food": {
+      "name": "poulet nyembwe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Poulet_%C3%A0_la_moambe.JPG/330px-Poulet_%C3%A0_la_moambe.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Gabon",
+      "image": "https://flagcdn.com/w160/ga.png"
+    },
+    "anthem": "Georges Aleka Damas"
+  },
+  "GMB": {
+    "emblem": {
+      "name": "National Flag & Seal of Gambia",
+      "image": "https://flagcdn.com/w160/gm.png"
+    }
+  },
+  "GEO": {
+    "bird": {
+      "name": "Common kestrel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Common_kestrel_falco_tinnunculus.jpg/330px-Common_kestrel_falco_tinnunculus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Georgia",
+      "image": "https://flagcdn.com/w160/ge.png"
+    },
+    "anthem": "David Magradze"
+  },
+  "DEU": {
+    "bird": {
+      "name": "Golden eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/330px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "schweinshaxe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/00ane_Haxen.jpg/330px-00ane_Haxen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Germany",
+      "image": "https://flagcdn.com/w160/de.png"
+    },
+    "anthem": "August Heinrich Hoffmann von Fallersleben"
+  },
+  "GHA": {
+    "food": {
+      "name": "fufu",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wrapped_fufu.jpg/330px-Wrapped_fufu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Ghana",
+      "image": "https://flagcdn.com/w160/gh.png"
+    },
+    "anthem": "Government committee"
+  },
+  "GRC": {
+    "food": {
+      "name": "horiatiki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Greece_Food_Horiatiki.JPG/330px-Greece_Food_Horiatiki.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Greece",
+      "image": "https://flagcdn.com/w160/gr.png"
+    },
+    "anthem": "Dionýsios Solomós"
+  },
+  "GRD": {
+    "bird": {
+      "name": "Grenada dove",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ece310767-fig-0001-m.jpg/330px-Ece310767-fig-0001-m.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "oil down",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cooking_oil_down_03.jpg/330px-Cooking_oil_down_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Grenada",
+      "image": "https://flagcdn.com/w160/gd.png"
+    },
+    "anthem": "Irva Merle Baptiste"
+  },
+  "GTM": {
+    "bird": {
+      "name": "Resplendent quetzal",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg/330px-Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "pepián",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cocinando_El_Pepian.jpg/330px-Cocinando_El_Pepian.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Guatemala",
+      "image": "https://flagcdn.com/w160/gt.png"
+    },
+    "anthem": "José Joaquín Palma"
+  },
+  "GIN": {
+    "food": {
+      "name": "poulet yassa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Poulet_Yassa_Chicken_rice_with_onion_sauce.jpg/330px-Poulet_Yassa_Chicken_rice_with_onion_sauce.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Guinea",
+      "image": "https://flagcdn.com/w160/gn.png"
+    },
+    "anthem": "Unknown"
+  },
+  "GNB": {
+    "food": {
+      "name": "caldo de mancarra"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Guinea-Bissau",
+      "image": "https://flagcdn.com/w160/gw.png"
+    },
+    "anthem": "Amílcar Cabral"
+  },
+  "GUY": {
+    "bird": {
+      "name": "Hoatzin",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg/330px-Hoatzin_%28Opisthocomus_hoazin%29_Rio_Napo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "pepperpot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Pepperpot_%2816135006279%29.jpg/330px-Pepperpot_%2816135006279%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Guyana",
+      "image": "https://flagcdn.com/w160/gy.png"
+    },
+    "anthem": "Archibald Leonard Luker"
+  },
+  "HTI": {
+    "bird": {
+      "name": "Hispaniolan trogon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hispaniolan_Trogon_%28Priotelus_roseigaster%29_%288082799519%29.jpg/330px-Hispaniolan_Trogon_%28Priotelus_roseigaster%29_%288082799519%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "griot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Griot_ha%C3%AFtien_%2842675563925%29.jpg/330px-Griot_ha%C3%AFtien_%2842675563925%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Haiti",
+      "image": "https://flagcdn.com/w160/ht.png"
+    },
+    "anthem": "Justin Lhérisson"
+  },
+  "HND": {
+    "bird": {
+      "name": "Scarlet macaw",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg/330px-Scarlet_macaw_%28Ara_macao_cyanopterus%29_Copan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "baleada",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Baleada.jpg/330px-Baleada.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Honduras",
+      "image": "https://flagcdn.com/w160/hn.png"
+    },
+    "anthem": "Augusto Constancio Coello"
+  },
+  "HUN": {
+    "bird": {
+      "name": "Saker falcon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Falco_cherrug_%28Marek_Szczepanek%29.jpg/330px-Falco_cherrug_%28Marek_Szczepanek%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "goulash",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gulyas080.jpg/330px-Gulyas080.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Hungary",
+      "image": "https://flagcdn.com/w160/hu.png"
+    },
+    "anthem": "(de facto) (de jure)"
+  },
+  "ISL": {
+    "bird": {
+      "name": "Gyrfalcon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Falco_rusticolus_white_cropped.jpg/330px-Falco_rusticolus_white_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "lamb",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamb_meat_%281%29.jpg/330px-Lamb_meat_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Iceland",
+      "image": "https://flagcdn.com/w160/is.png"
+    },
+    "anthem": "Matthías Jochumsson"
+  },
+  "IND": {
+    "bird": {
+      "name": "Indian peacock",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Peacock_on_tree_%2852077240794%29.jpg/330px-Peacock_on_tree_%2852077240794%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Khichdi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Dall_Khichdi.jpg/330px-Dall_Khichdi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of India",
+      "image": "https://flagcdn.com/w160/in.png"
+    },
+    "anthem": "Rabindranath Tagore"
+  },
+  "IDN": {
+    "bird": {
+      "name": "Javan hawk-eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Javan_hawk-eagle_%28Nisaetus_bartelsi%29.jpg/330px-Javan_hawk-eagle_%28Nisaetus_bartelsi%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "nasi goreng",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nasi_Goreng_Kampung_%2811967588375%29.jpg/330px-Nasi_Goreng_Kampung_%2811967588375%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Indonesia",
+      "image": "https://flagcdn.com/w160/id.png"
+    },
+    "anthem": "(original) (official)"
+  },
+  "IRN": {
+    "bird": {
+      "name": "Common nightingale",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal_%28cropped%29.jpg/330px-Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "abgoosht",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Dizi.jpg/330px-Dizi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Iran",
+      "image": "https://flagcdn.com/w160/ir.png"
+    },
+    "anthem": "Sayed Bagheri"
+  },
+  "IRQ": {
+    "food": {
+      "name": "masgouf",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Masgouf.jpg/330px-Masgouf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Iraq",
+      "image": "https://flagcdn.com/w160/iq.png"
+    },
+    "anthem": "Ibrahim Touqan"
+  },
+  "IRL": {
+    "bird": {
+      "name": "Northern lapwing",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Northern-Lapwing-Vanellus-vanellus.jpg/330px-Northern-Lapwing-Vanellus-vanellus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "soda bread",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ben_W_Bell_Soda_Bread_Farl_05_June_2007.jpg/330px-Ben_W_Bell_Soda_Bread_Farl_05_June_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Ireland",
+      "image": "https://flagcdn.com/w160/ie.png"
+    },
+    "anthem": "Peadar Kearney"
+  },
+  "ISR": {
+    "bird": {
+      "name": "Eurasian hoopoe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Israel._Eurasian_Hoopoe_%286497645007%29.jpg/330px-Israel._Eurasian_Hoopoe_%286497645007%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "falafel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/330px-Falafels_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Israel",
+      "image": "https://flagcdn.com/w160/il.png"
+    },
+    "anthem": "Naftali Herz Imber"
+  },
+  "ITA": {
+    "bird": {
+      "name": "Italian sparrow",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sparrow_on_blue_chair_%28cropped%29.jpg/330px-Sparrow_on_blue_chair_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "pasta",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/330px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Italy",
+      "image": "https://flagcdn.com/w160/it.png"
+    },
+    "anthem": "(de facto) (de jure)"
+  },
+  "CIV": {
+    "food": {
+      "name": "atcheke",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Attieke.JPG/330px-Attieke.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Ivory Coast",
+      "image": "https://flagcdn.com/w160/ci.png"
+    },
+    "anthem": ", and"
+  },
+  "JAM": {
+    "bird": {
+      "name": "red-billed streamertail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Red-billed_streamertail_%28Trochilus_polytmus%29_adult_male_2.jpg/330px-Red-billed_streamertail_%28Trochilus_polytmus%29_adult_male_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Ackee and saltfish",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ackee_and_Saltfish.jpg/330px-Ackee_and_Saltfish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Jamaica",
+      "image": "https://flagcdn.com/w160/jm.png"
+    },
+    "anthem": "Hugh Sherlock"
+  },
+  "JPN": {
+    "bird": {
+      "name": "Green pheasant",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Phasianus_versicolor_in_Japan.JPG/330px-Phasianus_versicolor_in_Japan.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "sushi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/330px-Sushi_platter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Japan",
+      "image": "https://flagcdn.com/w160/jp.png"
+    },
+    "anthem": "(original music) (lyrics) (current music) (law)"
+  },
+  "JOR": {
+    "bird": {
+      "name": "Sinai rosefinch",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Carpodacus_synoicus_-Jordan_-pair-8.jpg/330px-Carpodacus_synoicus_-Jordan_-pair-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "mansaf",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mansaf%2C_the_traditional_dish_of_Jordan.jpg/330px-Mansaf%2C_the_traditional_dish_of_Jordan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Jordan",
+      "image": "https://flagcdn.com/w160/jo.png"
+    },
+    "anthem": "Abdul Monem Al-Refai"
+  },
+  "KAZ": {
+    "bird": {
+      "name": "Steppe eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Steppe_Eagle_Portrait.jpg/330px-Steppe_Eagle_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "beshbarmak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%91%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D0%BA_%D0%B8%D0%B7_%D0%B3%D0%BE%D0%B2%D1%8F%D0%B4%D0%B8%D0%BD%D1%8B_01.jpg/330px-%D0%91%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D0%BA_%D0%B8%D0%B7_%D0%B3%D0%BE%D0%B2%D1%8F%D0%B4%D0%B8%D0%BD%D1%8B_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Kazakhstan",
+      "image": "https://flagcdn.com/w160/kz.png"
+    },
+    "anthem": "Nursultan Nazarbayev"
+  },
+  "KEN": {
+    "bird": {
+      "name": "Lilac-breasted roller",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/143_Lilac-breasted_roller_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg/330px-143_Lilac-breasted_roller_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ugali",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ugali_%26_Sukuma_Wiki.jpg/330px-Ugali_%26_Sukuma_Wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Kenya",
+      "image": "https://flagcdn.com/w160/ke.png"
+    },
+    "anthem": "The Anthem Commission"
+  },
+  "KIR": {
+    "food": {
+      "name": "Palusami",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Luaulau.png/330px-Luaulau.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Kiribati",
+      "image": "https://flagcdn.com/w160/ki.png"
+    },
+    "anthem": "Tamuera Ioteba Uriam"
+  },
+  "UNK": {
+    "food": {
+      "name": "flia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flia%CC%A0.jpg/330px-Flia%CC%A0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Kosovo",
+      "image": "https://flagcdn.com/w160/xk.png"
+    },
+    "anthem": "Europe"
+  },
+  "KWT": {
+    "food": {
+      "name": "Machboos Laham",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Machboos_%28cropped%29.JPG/330px-Machboos_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Kuwait",
+      "image": "https://flagcdn.com/w160/kw.png"
+    },
+    "anthem": "Ahmad Meshari Al-Adwani"
+  },
+  "KGZ": {
+    "food": {
+      "name": "beshbarmak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%91%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D0%BA_%D0%B8%D0%B7_%D0%B3%D0%BE%D0%B2%D1%8F%D0%B4%D0%B8%D0%BD%D1%8B_01.jpg/330px-%D0%91%D0%B5%D1%88%D0%B1%D0%B0%D1%80%D0%BC%D0%B0%D0%BA_%D0%B8%D0%B7_%D0%B3%D0%BE%D0%B2%D1%8F%D0%B4%D0%B8%D0%BD%D1%8B_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Kyrgyzstan",
+      "image": "https://flagcdn.com/w160/kg.png"
+    },
+    "anthem": "Djamil Sadykov and Eshmambet Kuluev"
+  },
+  "LAO": {
+    "food": {
+      "name": "larb/laap",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/LaoFood_LarbNeua.JPG/330px-LaoFood_LarbNeua.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Laos",
+      "image": "https://flagcdn.com/w160/la.png"
+    },
+    "anthem": "Sisana Sisane"
+  },
+  "LVA": {
+    "bird": {
+      "name": "White wagtail",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg/330px-20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "layered rye bread",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Rupjmaizes_k%C4%81rtojums.jpg/330px-Rupjmaizes_k%C4%81rtojums.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Latvia",
+      "image": "https://flagcdn.com/w160/lv.png"
+    },
+    "anthem": "Kārlis Baumanis"
+  },
+  "LBN": {
+    "food": {
+      "name": "kibbeh",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kibbeh3.jpg/330px-Kibbeh3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Lebanon",
+      "image": "https://flagcdn.com/w160/lb.png"
+    },
+    "anthem": "Rashid Nakhle"
+  },
+  "LSO": {
+    "food": {
+      "name": "Pap-pap",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ugali_%26_Sukuma_Wiki.jpg/330px-Ugali_%26_Sukuma_Wiki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Lesotho",
+      "image": "https://flagcdn.com/w160/ls.png"
+    },
+    "anthem": "François Coillard"
+  },
+  "LBR": {
+    "bird": {
+      "name": "Common bulbul",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Common_bulbul_%28Pycnonotus_barbatus_barbatus%29.jpg/330px-Common_bulbul_%28Pycnonotus_barbatus_barbatus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "dumboy"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Liberia",
+      "image": "https://flagcdn.com/w160/lr.png"
+    },
+    "anthem": "Daniel Bashiel Warner"
+  },
+  "LBY": {
+    "food": {
+      "name": "Couscous",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Libya",
+      "image": "https://flagcdn.com/w160/ly.png"
+    },
+    "anthem": "Al Bashir Al Arebi"
+  },
+  "LIE": {
+    "food": {
+      "name": "käsknöpfle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_%281%29.jpg/330px-Berggasthof_Haldenhof_-_K%C3%A4skn%C3%B6pfle_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Liechtenstein",
+      "image": "https://flagcdn.com/w160/li.png"
+    },
+    "anthem": "Jakob Josef Jauch"
+  },
+  "LTU": {
+    "bird": {
+      "name": "White stork",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/330px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "bigos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bigos_%281%29.jpg/330px-Bigos_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Lithuania",
+      "image": "https://flagcdn.com/w160/lt.png"
+    },
+    "anthem": "Vincas Kudirka"
+  },
+  "LUX": {
+    "bird": {
+      "name": "Goldcrest",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Goldcrest_1.jpg/330px-Goldcrest_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Judd mat Gaardebounen",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/JuddMatGaardebounen_Beer.JPG/330px-JuddMatGaardebounen_Beer.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Luxembourg",
+      "image": "https://flagcdn.com/w160/lu.png"
+    },
+    "anthem": "(de facto) (de jure)"
+  },
+  "MDG": {
+    "food": {
+      "name": "romazava",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Madagaskar_stew_2019-10-01.jpg/330px-Madagaskar_stew_2019-10-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Madagascar",
+      "image": "https://flagcdn.com/w160/mg.png"
+    },
+    "anthem": "Pastor Rahajason"
+  },
+  "MWI": {
+    "bird": {
+      "name": "African fish eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg/330px-African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Malawi",
+      "image": "https://flagcdn.com/w160/mw.png"
+    },
+    "anthem": "Michael-Fredrick Paul Sauka"
+  },
+  "MYS": {
+    "bird": {
+      "name": "Rhinoceros hornbill",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Buceros_rhinoceros_-Singapore_Zoo_-pair-8a.jpg/330px-Buceros_rhinoceros_-Singapore_Zoo_-pair-8a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "nasi lemak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Nasi_Lemak_dengan_Chili_Nasi_Lemak_dan_Sotong_Pedas%2C_di_Penang_Summer_Restaurant.jpg/330px-Nasi_Lemak_dengan_Chili_Nasi_Lemak_dan_Sotong_Pedas%2C_di_Penang_Summer_Restaurant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Malaysia",
+      "image": "https://flagcdn.com/w160/my.png"
+    },
+    "anthem": "multiple"
+  },
+  "MDV": {
+    "food": {
+      "name": "mas huni",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Mas_huni-roshi087.JPG/330px-Mas_huni-roshi087.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Maldives",
+      "image": "https://flagcdn.com/w160/mv.png"
+    },
+    "anthem": "Mohamed Jameel Didi"
+  },
+  "MLI": {
+    "food": {
+      "name": "tiguadege na",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Domoda_Senegal.jpg/330px-Domoda_Senegal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Mali",
+      "image": "https://flagcdn.com/w160/ml.png"
+    },
+    "anthem": "Seydou Badian Kouyate"
+  },
+  "MLT": {
+    "bird": {
+      "name": "Blue rock thrush",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Monticola_solitarius%2C_Spain_1.jpg/330px-Monticola_solitarius%2C_Spain_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "stuffat tal-fenek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Malta_Rabbit_fried_with_wine_and_garlic.JPG/330px-Malta_Rabbit_fried_with_wine_and_garlic.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Malta",
+      "image": "https://flagcdn.com/w160/mt.png"
+    },
+    "anthem": "Dun Karm Psaila"
+  },
+  "MHL": {
+    "food": {
+      "name": "Barramundi cod",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Panther.grouper.arp.jpg/330px-Panther.grouper.arp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Marshall Islands",
+      "image": "https://flagcdn.com/w160/mh.png"
+    },
+    "anthem": "Amata Kabua"
+  },
+  "MRT": {
+    "emblem": {
+      "name": "National Flag & Seal of Mauritania",
+      "image": "https://flagcdn.com/w160/mr.png"
+    },
+    "anthem": "Unknown"
+  },
+  "MUS": {
+    "bird": {
+      "name": "Mauritius kestrel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mauritius_kestrel_%28Falco_punctatus%29.jpg/330px-Mauritius_kestrel_%28Falco_punctatus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "dholl",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/3_types_of_lentil.png/330px-3_types_of_lentil.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Mauritius",
+      "image": "https://flagcdn.com/w160/mu.png"
+    },
+    "anthem": "Jean Georges Prosper"
+  },
+  "MEX": {
+    "bird": {
+      "name": "Golden eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/330px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "taco",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/330px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Mexico",
+      "image": "https://flagcdn.com/w160/mx.png"
+    },
+    "anthem": "Francisco González Bocanegra"
+  },
+  "FSM": {
+    "emblem": {
+      "name": "National Flag & Seal of Micronesia",
+      "image": "https://flagcdn.com/w160/fm.png"
+    },
+    "anthem": "Unknown"
+  },
+  "MDA": {
+    "food": {
+      "name": "mămăligă",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mamaliga.jpg/330px-Mamaliga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Moldova",
+      "image": "https://flagcdn.com/w160/md.png"
+    },
+    "anthem": "(unofficial)"
+  },
+  "MCO": {
+    "food": {
+      "name": "barbagiuan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Barbaguiai.jpg/330px-Barbaguiai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Monaco",
+      "image": "https://flagcdn.com/w160/mc.png"
+    },
+    "anthem": "Louis Notari"
+  },
+  "MNG": {
+    "bird": {
+      "name": "Saker falcon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Falco_cherrug_%28Marek_Szczepanek%29.jpg/330px-Falco_cherrug_%28Marek_Szczepanek%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "buuz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Buuz.jpg/330px-Buuz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Mongolia",
+      "image": "https://flagcdn.com/w160/mn.png"
+    },
+    "anthem": "Tsendiin Damdinsüren"
+  },
+  "MNE": {
+    "food": {
+      "name": "njeguški pršut",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Njegu%C5%A1ki_pr%C5%A1ut.jpg/330px-Njegu%C5%A1ki_pr%C5%A1ut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Montenegro",
+      "image": "https://flagcdn.com/w160/me.png"
+    },
+    "anthem": "folk song"
+  },
+  "MAR": {
+    "bird": {
+      "name": "Moussier's redstart",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Moussier%27s_redstart_%28Phoenicurus_moussieri%29_male.jpg/330px-Moussier%27s_redstart_%28Phoenicurus_moussieri%29_male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "couscous",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Morocco",
+      "image": "https://flagcdn.com/w160/ma.png"
+    },
+    "anthem": "Ali Squalli Houssaini"
+  },
+  "MOZ": {
+    "emblem": {
+      "name": "National Flag & Seal of Mozambique",
+      "image": "https://flagcdn.com/w160/mz.png"
+    },
+    "anthem": "Mia Couto"
+  },
+  "MMR": {
+    "bird": {
+      "name": "Grey peacock-pheasant",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Polyplectron_bicalcaratum_-Birmingham_Nature_Centre%2C_England-8a.jpg/330px-Polyplectron_bicalcaratum_-Birmingham_Nature_Centre%2C_England-8a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "mohinga",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Mohinga_in_Myanmar.jpg/330px-Mohinga_in_Myanmar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Myanmar",
+      "image": "https://flagcdn.com/w160/mm.png"
+    },
+    "anthem": "U Sein Mya Maung"
+  },
+  "NAM": {
+    "bird": {
+      "name": "African fish eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg/330px-African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Namibia",
+      "image": "https://flagcdn.com/w160/na.png"
+    },
+    "anthem": "Axali Doëseb"
+  },
+  "NRU": {
+    "food": {
+      "name": "coconut fish",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Coconuts_-_single_and_cracked_open.jpg/330px-Coconuts_-_single_and_cracked_open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Nauru",
+      "image": "https://flagcdn.com/w160/nr.png"
+    },
+    "anthem": "Margaret Hendrie"
+  },
+  "NPL": {
+    "bird": {
+      "name": "Himalayan monal",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Himalayan_Monal_at_Sagarmatha_National_Park%2C_Nepal.jpg/330px-Himalayan_Monal_at_Sagarmatha_National_Park%2C_Nepal.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "animal": {
+      "name": "Cow",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cow_and_its_calf.jpg/330px-Cow_and_its_calf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Gundruk",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Gundruk_NP.jpg/330px-Gundruk_NP.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Nepal",
+      "image": "https://flagcdn.com/w160/np.png"
+    },
+    "anthem": "Byakul Maila"
+  },
+  "NLD": {
+    "bird": {
+      "name": "Black-tailed godwit",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Black-tailed_Godwit_Uferschnepfe.jpg/330px-Black-tailed_Godwit_Uferschnepfe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "stamppot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Boerenkool_stamppot.jpg/330px-Boerenkool_stamppot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Netherlands",
+      "image": "https://flagcdn.com/w160/nl.png"
+    },
+    "anthem": "Philips of Marnix"
+  },
+  "NZL": {
+    "bird": {
+      "name": "North Island brown kiwi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/TeTuatahianui.jpg/330px-TeTuatahianui.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "meat pie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Meat_pie.jpg/330px-Meat_pie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of New Zealand",
+      "image": "https://flagcdn.com/w160/nz.png"
+    },
+    "anthem": "(national hymn)1977 (national anthem)"
+  },
+  "NIC": {
+    "bird": {
+      "name": "Turquoise-browed motmot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Turquoise-browed_motmot_%28Eumomota_superciliosa_apiaster%29_Copan_2.jpg/330px-Turquoise-browed_motmot_%28Eumomota_superciliosa_apiaster%29_Copan_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "gallo pinto",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gallo_Pinto.jpg/330px-Gallo_Pinto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Nicaragua",
+      "image": "https://flagcdn.com/w160/ni.png"
+    },
+    "anthem": "Salomón Ibarra Mayorga"
+  },
+  "NER": {
+    "food": {
+      "name": "dambou",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dambu.jpg/330px-Dambu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Niger",
+      "image": "https://flagcdn.com/w160/ne.png"
+    }
+  },
+  "NGA": {
+    "bird": {
+      "name": "Black crowned crane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Black_Crowned_Crane_1194px.jpg/330px-Black_Crowned_Crane_1194px.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "tuwon shinkafa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Tuwo_Shinkafa_with_garden_egg_Soup.jpg/330px-Tuwo_Shinkafa_with_garden_egg_Soup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Nigeria",
+      "image": "https://flagcdn.com/w160/ng.png"
+    },
+    "anthem": "Lillian Jean Williams"
+  },
+  "PRK": {
+    "bird": {
+      "name": "Korean magpie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Korean_magpie_in_Daejeon_%28side_profile%29.jpg/330px-Korean_magpie_in_Daejeon_%28side_profile%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of North Korea",
+      "image": "https://flagcdn.com/w160/kp.png"
+    },
+    "anthem": "Pak Seyŏng"
+  },
+  "MKD": {
+    "food": {
+      "name": "tavče gravče",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%D0%93%D1%80%D0%B0%D0%B2_%D0%B2%D0%BE_%D1%82%D0%B0%D0%B2%D0%B0%28%D1%82%D0%B0%D1%84%D1%87%D0%B5_%D0%B3%D1%80%D0%B0%D0%B2%D1%87%D0%B5%29_%283%29.jpg/330px-%D0%93%D1%80%D0%B0%D0%B2_%D0%B2%D0%BE_%D1%82%D0%B0%D0%B2%D0%B0%28%D1%82%D0%B0%D1%84%D1%87%D0%B5_%D0%B3%D1%80%D0%B0%D0%B2%D1%87%D0%B5%29_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of North Macedonia",
+      "image": "https://flagcdn.com/w160/mk.png"
+    },
+    "anthem": "Vlado Maleski"
+  },
+  "NOR": {
+    "bird": {
+      "name": "White-throated dipper",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cinclus_cinclus_-Kirkcudbright%2C_Scotland-8.jpg/330px-Cinclus_cinclus_-Kirkcudbright%2C_Scotland-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "fårikål",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/F%C3%A5r_i_k%C3%A5l.jpg/330px-F%C3%A5r_i_k%C3%A5l.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Norway",
+      "image": "https://flagcdn.com/w160/no.png"
+    },
+    "anthem": "de facto"
+  },
+  "OMN": {
+    "food": {
+      "name": "shuwa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Iraqi_Qoozi_.jpg/330px-Iraqi_Qoozi_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Oman",
+      "image": "https://flagcdn.com/w160/om.png"
+    },
+    "anthem": "Rashid bin Uzayyiz Al Khusaidi"
+  },
+  "PAK": {
+    "bird": {
+      "name": "Chukar partridge",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Chukarhuhn_Weltvogelpark_Walsrode_2010.jpg/330px-Chukarhuhn_Weltvogelpark_Walsrode_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "biryani",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/330px-%22Hyderabadi_Dum_Biryani%22.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Pakistan",
+      "image": "https://flagcdn.com/w160/pk.png"
+    },
+    "anthem": "Hafeez Jullundhri"
+  },
+  "PLW": {
+    "bird": {
+      "name": "Palau fruit dove",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Palau_fruit_dove_%28Ptilinopus_pelewensis%29_Rock_Islands.jpg/330px-Palau_fruit_dove_%28Ptilinopus_pelewensis%29_Rock_Islands.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Palau",
+      "image": "https://flagcdn.com/w160/pw.png"
+    },
+    "anthem": "multiple"
+  },
+  "PAN": {
+    "bird": {
+      "name": "Harpy eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Harpia_harpyja_001_800.jpg/330px-Harpia_harpyja_001_800.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "sancocho",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sancocho_de_espinazo_de_cerdo.jpg/330px-Sancocho_de_espinazo_de_cerdo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Panama",
+      "image": "https://flagcdn.com/w160/pa.png"
+    },
+    "anthem": "Jeronimo de la Ossa"
+  },
+  "PNG": {
+    "bird": {
+      "name": "Raggiana bird-of-paradise",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Raggiana_Bird-of-paradise_0A2A5379.jpg/330px-Raggiana_Bird-of-paradise_0A2A5379.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Papua New Guinea",
+      "image": "https://flagcdn.com/w160/pg.png"
+    }
+  },
+  "PRY": {
+    "bird": {
+      "name": "Bare-throated bellbird",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Procnias_nudicollis.jpg/330px-Procnias_nudicollis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "Sopa paraguaya",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Sopa_Paraguaya_2.jpg/330px-Sopa_Paraguaya_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Paraguay",
+      "image": "https://flagcdn.com/w160/py.png"
+    },
+    "anthem": "Francisco Acuña de Figueroa"
+  },
+  "PER": {
+    "bird": {
+      "name": "Andean cock-of-the-rock",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg/330px-Andean_cock-of-the-rock_%28Rupicola_peruvianus_sanguinolentus%29_male_Antioquia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "ceviche",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ceviche_de_pescado_%28La_Punta%2C_Callao%29.jpg/330px-Ceviche_de_pescado_%28La_Punta%2C_Callao%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Peru",
+      "image": "https://flagcdn.com/w160/pe.png"
+    },
+    "anthem": "José de la Torre Ugarte y Alarcón"
+  },
+  "PHL": {
+    "bird": {
+      "name": "Philippine eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pamarayeg_IIIx2_%28cropped%29.jpg/330px-Pamarayeg_IIIx2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "adobo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Adobo_DSCF4391.jpg/330px-Adobo_DSCF4391.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Philippines",
+      "image": "https://flagcdn.com/w160/ph.png"
+    },
+    "anthem": "José Palma"
+  },
+  "POL": {
+    "bird": {
+      "name": "White-tailed eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/NZ7_5265_%2852812350718%29.jpg/330px-NZ7_5265_%2852812350718%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "bigos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bigos_%281%29.jpg/330px-Bigos_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Poland",
+      "image": "https://flagcdn.com/w160/pl.png"
+    },
+    "anthem": "Józef Wybicki"
+  },
+  "PRT": {
+    "food": {
+      "name": "bacalhau",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Klippfisk.jpg/330px-Klippfisk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Portugal",
+      "image": "https://flagcdn.com/w160/pt.png"
+    },
+    "anthem": "Henrique Lopes de Mendonça"
+  },
+  "QAT": {
+    "food": {
+      "name": "machboos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Machboos_%28cropped%29.JPG/330px-Machboos_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Qatar",
+      "image": "https://flagcdn.com/w160/qa.png"
+    },
+    "anthem": "Sheikh Mubarak bin Saïf al-Thani"
+  },
+  "ROU": {
+    "bird": {
+      "name": "Golden eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/330px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "mămăligă",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Mamaliga.jpg/330px-Mamaliga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Romania",
+      "image": "https://flagcdn.com/w160/ro.png"
+    },
+    "anthem": "Andrei Mureșanu"
+  },
+  "RUS": {
+    "food": {
+      "name": "beef stroganoff"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Russia",
+      "image": "https://flagcdn.com/w160/ru.png"
+    },
+    "anthem": "Sergey Mikhalkov"
+  },
+  "RWA": {
+    "bird": {
+      "name": "Grey crowned crane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Grey_crowned_crane_%28Balearica_regulorum_gibbericeps%29.jpg/330px-Grey_crowned_crane_%28Balearica_regulorum_gibbericeps%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Rwanda",
+      "image": "https://flagcdn.com/w160/rw.png"
+    },
+    "anthem": "Faustin Murigo"
+  },
+  "KNA": {
+    "bird": {
+      "name": "Brown pelican",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Brown_pelican_in_flight_%28Bodega_Bay%29.jpg/330px-Brown_pelican_in_flight_%28Bodega_Bay%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Saint Kitts and Nevis",
+      "image": "https://flagcdn.com/w160/kn.png"
+    }
+  },
+  "LCA": {
+    "bird": {
+      "name": "Saint Lucia amazon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Amazona_versicolor_-St_Lucia-5a.jpg/330px-Amazona_versicolor_-St_Lucia-5a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Saint Lucia",
+      "image": "https://flagcdn.com/w160/lc.png"
+    },
+    "anthem": "Charles Jesse"
+  },
+  "VCT": {
+    "bird": {
+      "name": "St Vincent parrot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Amazona_guildingii_-Botanical_Gardens_-Kingstown_-Saint_Vincent-8a-4c.jpg/330px-Amazona_guildingii_-Botanical_Gardens_-Kingstown_-Saint_Vincent-8a-4c.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Saint Vincent and the Grenadines",
+      "image": "https://flagcdn.com/w160/vc.png"
+    },
+    "anthem": "Phyllis Punnett"
+  },
+  "WSM": {
+    "bird": {
+      "name": "Tooth-billed pigeon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Naturalis_Biodiversity_Center_-_ZMA.AVES.56900_-_Didunculus_strigirostris_Jardine%2C_1845_-_Columbidae_-_skin_specimen.jpeg/330px-Naturalis_Biodiversity_Center_-_ZMA.AVES.56900_-_Didunculus_strigirostris_Jardine%2C_1845_-_Columbidae_-_skin_specimen.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Samoa",
+      "image": "https://flagcdn.com/w160/ws.png"
+    }
+  },
+  "SMR": {
+    "emblem": {
+      "name": "National Flag & Seal of San Marino",
+      "image": "https://flagcdn.com/w160/sm.png"
+    },
+    "anthem": "Giosuè Carducci"
+  },
+  "STP": {
+    "emblem": {
+      "name": "National Flag & Seal of São Tomé and Príncipe",
+      "image": "https://flagcdn.com/w160/st.png"
+    },
+    "anthem": "Alda Neves da Graça do Espírito Santo"
+  },
+  "SAU": {
+    "emblem": {
+      "name": "National Flag & Seal of Saudi Arabia",
+      "image": "https://flagcdn.com/w160/sa.png"
+    },
+    "anthem": "Ibrahim Khafaji"
+  },
+  "SEN": {
+    "emblem": {
+      "name": "National Flag & Seal of Senegal",
+      "image": "https://flagcdn.com/w160/sn.png"
+    },
+    "anthem": "Léopold Sédar Senghor"
+  },
+  "SRB": {
+    "bird": {
+      "name": "Eastern imperial eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Eastern_Imperial_Eagle_cr.jpg/330px-Eastern_Imperial_Eagle_cr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Serbia",
+      "image": "https://flagcdn.com/w160/rs.png"
+    },
+    "anthem": "Jovan Đorđević"
+  },
+  "SYC": {
+    "bird": {
+      "name": "Seychelles black parrot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Black_parrot_Seychelles.jpg/330px-Black_parrot_Seychelles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Seychelles",
+      "image": "https://flagcdn.com/w160/sc.png"
+    }
+  },
+  "SLE": {
+    "animal": {
+      "name": "Chimpanzee",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/330px-015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Sierra Leone",
+      "image": "https://flagcdn.com/w160/sl.png"
+    },
+    "anthem": "Clifford Nelson Fyle"
+  },
+  "SGP": {
+    "bird": {
+      "name": "Crimson sunbird",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/0A2A6965_Crimson_Sunbird.jpg/330px-0A2A6965_Crimson_Sunbird.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Singapore",
+      "image": "https://flagcdn.com/w160/sg.png"
+    },
+    "anthem": "Zubir Said"
+  },
+  "SVK": {
+    "emblem": {
+      "name": "National Flag & Seal of Slovakia",
+      "image": "https://flagcdn.com/w160/sk.png"
+    },
+    "anthem": "Janko Matúška"
+  },
+  "SVN": {
+    "emblem": {
+      "name": "National Flag & Seal of Slovenia",
+      "image": "https://flagcdn.com/w160/si.png"
+    },
+    "anthem": "(as regional anthem) (as national anthem)"
+  },
+  "SLB": {
+    "emblem": {
+      "name": "National Flag & Seal of Solomon Islands",
+      "image": "https://flagcdn.com/w160/sb.png"
+    },
+    "anthem": "Panapasa Balekana"
+  },
+  "SOM": {
+    "emblem": {
+      "name": "National Flag & Seal of Somalia",
+      "image": "https://flagcdn.com/w160/so.png"
+    },
+    "anthem": "Abdullahi Qarshe"
+  },
+  "ZAF": {
+    "bird": {
+      "name": "Blue crane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Grus_paradisea_Etosha_1.jpg/330px-Grus_paradisea_Etosha_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of South Africa",
+      "image": "https://flagcdn.com/w160/za.png"
+    },
+    "anthem": "Enoch Sontonga"
+  },
+  "KOR": {
+    "bird": {
+      "name": "Korean magpie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Korean_magpie_in_Daejeon_%28side_profile%29.jpg/330px-Korean_magpie_in_Daejeon_%28side_profile%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of South Korea",
+      "image": "https://flagcdn.com/w160/kr.png"
+    },
+    "anthem": "An Chang-ho"
+  },
+  "SSD": {
+    "emblem": {
+      "name": "National Flag & Seal of South Sudan",
+      "image": "https://flagcdn.com/w160/ss.png"
+    },
+    "anthem": "Juba University"
+  },
+  "ESP": {
+    "emblem": {
+      "name": "National Flag & Seal of Spain",
+      "image": "https://flagcdn.com/w160/es.png"
+    },
+    "anthem": ", 1942"
+  },
+  "LKA": {
+    "bird": {
+      "name": "Sri Lanka junglefowl",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Flickr_-_Rainbirder_-_Ceylon_Junglefowl_%28Gallus_lafayetii%29_Male.jpg/330px-Flickr_-_Rainbirder_-_Ceylon_Junglefowl_%28Gallus_lafayetii%29_Male.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Sri Lanka",
+      "image": "https://flagcdn.com/w160/lk.png"
+    },
+    "anthem": "Ananda Samarakoon"
+  },
+  "SDN": {
+    "emblem": {
+      "name": "National Flag & Seal of Sudan",
+      "image": "https://flagcdn.com/w160/sd.png"
+    },
+    "anthem": "Sayyed Ahmed Mohammed Salih"
+  },
+  "SUR": {
+    "emblem": {
+      "name": "National Flag & Seal of Suriname",
+      "image": "https://flagcdn.com/w160/sr.png"
+    },
+    "anthem": "Cornelis Atses Hoekstra and Henry de Ziel"
+  },
+  "SWE": {
+    "bird": {
+      "name": "Common blackbird",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Common_Blackbird.jpg/330px-Common_Blackbird.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Sweden",
+      "image": "https://flagcdn.com/w160/se.png"
+    },
+    "anthem": "de facto (never adopted de jure)"
+  },
+  "CHE": {
+    "food": {
+      "name": "fondue",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fondue_dish.jpg/330px-Fondue_dish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Switzerland",
+      "image": "https://flagcdn.com/w160/ch.png"
+    },
+    "anthem": "(de facto) (de jure)"
+  },
+  "SYR": {
+    "emblem": {
+      "name": "National Flag & Seal of Syria",
+      "image": "https://flagcdn.com/w160/sy.png"
+    },
+    "anthem": "de facto"
+  },
+  "TJK": {
+    "bird": {
+      "name": "Golden eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/330px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "osh palov",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Afghan_Palo.jpg/330px-Afghan_Palo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Tajikistan",
+      "image": "https://flagcdn.com/w160/tj.png"
+    },
+    "anthem": "Gulnazar Keldi"
+  },
+  "TZA": {
+    "food": {
+      "name": "chipsi mayai",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chipsi_mayai_%28zege%29.jpg/330px-Chipsi_mayai_%28zege%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Tanzania",
+      "image": "https://flagcdn.com/w160/tz.png"
+    },
+    "anthem": "collectively"
+  },
+  "THA": {
+    "bird": {
+      "name": "Siamese fireback",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Siamese-fireback-Lophura-diardi-khao-yai-national-park.jpg/330px-Siamese-fireback-Lophura-diardi-khao-yai-national-park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "pad thai",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/330px-Phat_Thai_kung_Chang_Khien_street_stall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Thailand",
+      "image": "https://flagcdn.com/w160/th.png"
+    },
+    "anthem": "Luang Saranupraphan"
+  },
+  "TLS": {
+    "emblem": {
+      "name": "National Flag & Seal of Timor-Leste",
+      "image": "https://flagcdn.com/w160/tl.png"
+    },
+    "anthem": "Francisco Borja da Costa"
+  },
+  "TGO": {
+    "food": {
+      "name": "fufu",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wrapped_fufu.jpg/330px-Wrapped_fufu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Togo",
+      "image": "https://flagcdn.com/w160/tg.png"
+    }
+  },
+  "TON": {
+    "food": {
+      "name": "'ota 'ika"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Tonga",
+      "image": "https://flagcdn.com/w160/to.png"
+    },
+    "anthem": "Uelingatoni Ngū Tupoumalohi"
+  },
+  "TTO": {
+    "bird": {
+      "name": "Scarlet ibis",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Oceanografic_Scarlet_Ibis_02.jpg/330px-Oceanografic_Scarlet_Ibis_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "doubles"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Trinidad and Tobago",
+      "image": "https://flagcdn.com/w160/tt.png"
+    },
+    "anthem": "Patrick Castagne"
+  },
+  "TUN": {
+    "food": {
+      "name": "couscous",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/330px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Tunisia",
+      "image": "https://flagcdn.com/w160/tn.png"
+    },
+    "anthem": "Aboul-Qacem Echebbi"
+  },
+  "TUR": {
+    "emblem": {
+      "name": "National Flag & Seal of Türkiye",
+      "image": "https://flagcdn.com/w160/tr.png"
+    }
+  },
+  "TKM": {
+    "bird": {
+      "name": "Black francolin",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Black_Francolin_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_01.jpg/330px-Black_Francolin_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Turkmenistan",
+      "image": "https://flagcdn.com/w160/tm.png"
+    },
+    "anthem": "(original version) (current version)"
+  },
+  "TUV": {
+    "food": {
+      "name": "pulaka"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Tuvalu",
+      "image": "https://flagcdn.com/w160/tv.png"
+    },
+    "anthem": "Afaese Manoa"
+  },
+  "UGA": {
+    "bird": {
+      "name": "East African crowned crane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Grey_crowned_crane_%28Balearica_regulorum_gibbericeps%29.jpg/330px-Grey_crowned_crane_%28Balearica_regulorum_gibbericeps%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Uganda",
+      "image": "https://flagcdn.com/w160/ug.png"
+    },
+    "anthem": "George Wilberforce Kakoma"
+  },
+  "UKR": {
+    "bird": {
+      "name": "White stork",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg/330px-White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Ukraine",
+      "image": "https://flagcdn.com/w160/ua.png"
+    },
+    "anthem": "Pavlo Chubynsky"
+  },
+  "ARE": {
+    "bird": {
+      "name": "Saker falcon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Falco_cherrug_%28Marek_Szczepanek%29.jpg/330px-Falco_cherrug_%28Marek_Szczepanek%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of United Arab Emirates",
+      "image": "https://flagcdn.com/w160/ae.png"
+    },
+    "anthem": "Arif Al Sheikh Abdullah Al Hassan"
+  },
+  "GBR": {
+    "bird": {
+      "name": "European robin",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Erithacus_rubecula_with_cocked_head.jpg/330px-Erithacus_rubecula_with_cocked_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "animal": {
+      "name": "Bulldog",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Whitebulldog.jpg/330px-Whitebulldog.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of United Kingdom",
+      "image": "https://flagcdn.com/w160/gb.png"
+    },
+    "anthem": "de facto (never adopted de jure)"
+  },
+  "USA": {
+    "bird": {
+      "name": "Bald eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg/330px-Bald_eagle_about_to_fly_in_Alaska_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of United States",
+      "image": "https://flagcdn.com/w160/us.png"
+    },
+    "anthem": "Francis Scott Key"
+  },
+  "URY": {
+    "bird": {
+      "name": "Southern lapwing",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Southern_Lapwing_-_Indaiatuba%2C_SP%2C_BR.jpg/330px-Southern_Lapwing_-_Indaiatuba%2C_SP%2C_BR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Uruguay",
+      "image": "https://flagcdn.com/w160/uy.png"
+    },
+    "anthem": "Francisco Acuña de Figueroa"
+  },
+  "UZB": {
+    "bird": {
+      "name": "Huma bird",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/20230610_Boukhara246_Huma.jpg/330px-20230610_Boukhara246_Huma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Uzbekistan",
+      "image": "https://flagcdn.com/w160/uz.png"
+    },
+    "anthem": "Abdulla Aripov"
+  },
+  "VUT": {
+    "food": {
+      "name": "laplap"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Vanuatu",
+      "image": "https://flagcdn.com/w160/vu.png"
+    }
+  },
+  "VAT": {
+    "emblem": {
+      "name": "National Flag & Seal of Vatican City",
+      "image": "https://flagcdn.com/w160/va.png"
+    },
+    "anthem": "Antonio Allegra"
+  },
+  "VEN": {
+    "bird": {
+      "name": "Venezuelan troupial",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Curacao-Icterus-Icterus-2013.JPG/330px-Curacao-Icterus-Icterus-2013.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "pabellón criollo"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Venezuela",
+      "image": "https://flagcdn.com/w160/ve.png"
+    },
+    "anthem": "Vicente Salias"
+  },
+  "VNM": {
+    "emblem": {
+      "name": "National Flag & Seal of Vietnam",
+      "image": "https://flagcdn.com/w160/vn.png"
+    },
+    "anthem": "Văn Cao"
+  },
+  "YEM": {
+    "bird": {
+      "name": "Arabian grosbeak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Rhynchostruthus_percivali.jpg/330px-Rhynchostruthus_percivali.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "saltah"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Yemen",
+      "image": "https://flagcdn.com/w160/ye.png"
+    },
+    "anthem": "Abdallah Abdulwahab Noman"
+  },
+  "ZMB": {
+    "bird": {
+      "name": "African fish eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg/330px-African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "nshima"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Zambia",
+      "image": "https://flagcdn.com/w160/zm.png"
+    },
+    "anthem": "collectively"
+  },
+  "ZWE": {
+    "bird": {
+      "name": "African fish eagle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg/330px-African_fish_eagle%2C_Haliaeetus_vocifer%2C_at_Chobe_National_Park%2C_Botswana_%2833516612831%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    },
+    "food": {
+      "name": "sadza"
+    },
+    "emblem": {
+      "name": "National Flag & Seal of Zimbabwe",
+      "image": "https://flagcdn.com/w160/zw.png"
+    },
+    "anthem": "Solomon Mutswairo"
+  },
+  "MNP": {
+    "bird": {
+      "name": "Mariana Fruit Dove"
+    },
+    "animal": {
+      "name": "Green Sea Turtle"
+    },
+    "flower": {
+      "name": "Plumeria"
+    },
+    "food": {
+      "name": "Apigigi & Coconut Crab"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Northern Mariana Islands",
+      "image": "https://flagcdn.com/w160/mp.png"
+    },
+    "anthem": "Gi Talo Gi Halom Tasi"
+  },
+  "VIR": {
+    "bird": {
+      "name": "Bananaquit"
+    },
+    "animal": {
+      "name": "Hawksbill Sea Turtle"
+    },
+    "flower": {
+      "name": "Yellow Elder"
+    },
+    "food": {
+      "name": "Fungi & Kallaloo"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of U.S. Virgin Islands",
+      "image": "https://flagcdn.com/w160/vi.png"
+    },
+    "anthem": "Virgin Islands March"
+  },
+  "GUM": {
+    "bird": {
+      "name": "Guam Rail (Ko’ko’)"
+    },
+    "animal": {
+      "name": "Mariana Fruit Bat"
+    },
+    "flower": {
+      "name": "Bougainvillea"
+    },
+    "food": {
+      "name": "Kelaguen & Red Rice"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Guam",
+      "image": "https://flagcdn.com/w160/gu.png"
+    },
+    "anthem": "Stand Ye Guamanians"
+  },
+  "ASM": {
+    "bird": {
+      "name": "Pacific Pigeon"
+    },
+    "animal": {
+      "name": "Samoan Flying Fox"
+    },
+    "flower": {
+      "name": "Paogo (Pandanus)"
+    },
+    "food": {
+      "name": "Palusami & Oka"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of American Samoa",
+      "image": "https://flagcdn.com/w160/as.png"
+    },
+    "anthem": "Amerika Samoa"
+  },
+  "PRI": {
+    "bird": {
+      "name": "Puerto Rican Spindalis"
+    },
+    "animal": {
+      "name": "Coquí Tree Frog"
+    },
+    "flower": {
+      "name": "Flor de Maga"
+    },
+    "food": {
+      "name": "Mofongo & Arroz con Gandules"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Puerto Rico",
+      "image": "https://flagcdn.com/w160/pr.png"
+    },
+    "anthem": "La Borinqueña"
+  },
+  "SGS": {
+    "bird": {
+      "name": "King Penguin"
+    },
+    "animal": {
+      "name": "Antarctic Fur Seal"
+    },
+    "flower": {
+      "name": "Tussac Grass"
+    },
+    "food": {
+      "name": "Research Station Fare"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of South Georgia and the South Sandwich Islands",
+      "image": "https://flagcdn.com/w160/gs.png"
+    },
+    "anthem": "God Save the King"
+  },
+  "IOT": {
+    "bird": {
+      "name": "Red-footed Booby"
+    },
+    "animal": {
+      "name": "Coconut Crab"
+    },
+    "flower": {
+      "name": "Sea Hibiscus"
+    },
+    "food": {
+      "name": "Grilled Reef Fish"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of British Indian Ocean Territory",
+      "image": "https://flagcdn.com/w160/io.png"
+    },
+    "anthem": "God Save the King"
+  },
+  "SHN": {
+    "bird": {
+      "name": "Saint Helena Plover (Wirebird)"
+    },
+    "animal": {
+      "name": "Jonathan the Giant Tortoise"
+    },
+    "flower": {
+      "name": "Saint Helena Ebony"
+    },
+    "food": {
+      "name": "Plo (Spiced Rice & Fish)"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Saint Helena, Ascension & Tristan da Cunha",
+      "image": "https://flagcdn.com/w160/sh.png"
+    },
+    "anthem": "My Saint Helena Island"
+  },
+  "PCN": {
+    "bird": {
+      "name": "Pitcairn Reed Warbler"
+    },
+    "animal": {
+      "name": "Green Sea Turtle"
+    },
+    "flower": {
+      "name": "Miro Blossom"
+    },
+    "food": {
+      "name": "Pitcairn Honey & Pilhi"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Pitcairn Islands",
+      "image": "https://flagcdn.com/w160/pn.png"
+    },
+    "anthem": "Come Ye Blessed"
+  },
+  "AIA": {
+    "bird": {
+      "name": "Zenaida Dove"
+    },
+    "animal": {
+      "name": "Spiny Lobster"
+    },
+    "flower": {
+      "name": "White Cedar"
+    },
+    "food": {
+      "name": "Pigeon Peas and Rice"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Anguilla",
+      "image": "https://flagcdn.com/w160/ai.png"
+    },
+    "anthem": "God Bless Anguilla"
+  },
+  "FLK": {
+    "bird": {
+      "name": "Rockhopper Penguin"
+    },
+    "animal": {
+      "name": "Southern Sea Lion"
+    },
+    "flower": {
+      "name": "Pale Maiden"
+    },
+    "food": {
+      "name": "Falkland Lamb Roast"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Falkland Islands",
+      "image": "https://flagcdn.com/w160/fk.png"
+    },
+    "anthem": "God Save the King"
+  },
+  "CYM": {
+    "bird": {
+      "name": "Grand Cayman Parrot"
+    },
+    "animal": {
+      "name": "Blue Iguana"
+    },
+    "flower": {
+      "name": "Wild Banana Orchid"
+    },
+    "food": {
+      "name": "Cayman-style Conch & Turtle Stew"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Cayman Islands",
+      "image": "https://flagcdn.com/w160/ky.png"
+    },
+    "anthem": "Beloved Isle Cayman"
+  },
+  "BMU": {
+    "bird": {
+      "name": "Bermuda Petrel (Cahow)"
+    },
+    "animal": {
+      "name": "Bermuda Skink"
+    },
+    "flower": {
+      "name": "Bermudiana"
+    },
+    "food": {
+      "name": "Bermuda Fish Chowder"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Bermuda",
+      "image": "https://flagcdn.com/w160/bm.png"
+    },
+    "anthem": "Hail to Bermuda"
+  },
+  "VGB": {
+    "bird": {
+      "name": "Zenaida Dove"
+    },
+    "animal": {
+      "name": "Anegada Rock Iguana"
+    },
+    "flower": {
+      "name": "White Cedar"
+    },
+    "food": {
+      "name": "Fish & Fungi"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of British Virgin Islands",
+      "image": "https://flagcdn.com/w160/vg.png"
+    },
+    "anthem": "Oh, Beautiful Virgin Islands"
+  },
+  "TCA": {
+    "bird": {
+      "name": "Brown Pelican"
+    },
+    "animal": {
+      "name": "Turks and Caicos Rock Iguana"
+    },
+    "flower": {
+      "name": "Turk’s Head Cactus"
+    },
+    "food": {
+      "name": "Conch Salad & Peas and Rice"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Turks and Caicos Islands",
+      "image": "https://flagcdn.com/w160/tc.png"
+    },
+    "anthem": "This Land of Ours"
+  },
+  "MSR": {
+    "bird": {
+      "name": "Montserrat Oriole"
+    },
+    "animal": {
+      "name": "Mountain Chicken Frog"
+    },
+    "flower": {
+      "name": "Heliconia"
+    },
+    "food": {
+      "name": "Goat Water Stew"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Montserrat",
+      "image": "https://flagcdn.com/w160/ms.png"
+    },
+    "anthem": "Motherland"
+  },
+  "JEY": {
+    "bird": {
+      "name": "Brent Goose"
+    },
+    "animal": {
+      "name": "Jersey Cow"
+    },
+    "flower": {
+      "name": "Jersey Lily"
+    },
+    "food": {
+      "name": "Jersey Royal Potatoes & Bean Crock"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Jersey",
+      "image": "https://flagcdn.com/w160/je.png"
+    },
+    "anthem": "Island Home"
+  },
+  "GGY": {
+    "bird": {
+      "name": "Atlantic Puffin"
+    },
+    "animal": {
+      "name": "Guernsey Cow"
+    },
+    "flower": {
+      "name": "Guernsey Lily (Nerine)"
+    },
+    "food": {
+      "name": "Guernsey Gâche & Bean Jar"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Guernsey",
+      "image": "https://flagcdn.com/w160/gg.png"
+    },
+    "anthem": "Sarnia Cherie"
+  },
+  "IMN": {
+    "bird": {
+      "name": "Hen Harrier"
+    },
+    "animal": {
+      "name": "Manx Loaghtan Sheep & Manx Cat"
+    },
+    "flower": {
+      "name": "Cushag (Ragwort)"
+    },
+    "food": {
+      "name": "Manx Kippers & Spuds and Herring"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Isle of Man",
+      "image": "https://flagcdn.com/w160/im.png"
+    },
+    "anthem": "Arrane Ashoonagh dy Vannin"
+  },
+  "TWN": {
+    "bird": {
+      "name": "Taiwan Blue Magpie"
+    },
+    "animal": {
+      "name": "Formosan Black Bear"
+    },
+    "flower": {
+      "name": "Plum Blossom"
+    },
+    "food": {
+      "name": "Beef Noodle Soup & Bubble Tea"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Taiwan",
+      "image": "https://flagcdn.com/w160/tw.png"
+    },
+    "anthem": "National Anthem of the Republic of China"
+  },
+  "SOL": {
+    "bird": {
+      "name": "Superb Starling"
+    },
+    "animal": {
+      "name": "Somali Wild Ass"
+    },
+    "flower": {
+      "name": "Acacia Blossom"
+    },
+    "food": {
+      "name": "Bariis Iskukaris"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Somaliland",
+      "image": "https://flagcdn.com/w160/so.png"
+    },
+    "anthem": "Samo ku waar"
+  },
+  "NIU": {
+    "bird": {
+      "name": "Polynesian Triller"
+    },
+    "animal": {
+      "name": "Coconut Crab (Uga)"
+    },
+    "flower": {
+      "name": "Tiare"
+    },
+    "food": {
+      "name": "Takihi"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Niue",
+      "image": "https://flagcdn.com/w160/nu.png"
+    },
+    "anthem": "Ko e Iki he Lagi"
+  },
+  "COK": {
+    "bird": {
+      "name": "Kākerōri (Rarotonga Monarch)"
+    },
+    "animal": {
+      "name": "Humpback Whale"
+    },
+    "flower": {
+      "name": "Tiare Māori"
+    },
+    "food": {
+      "name": "Ika Mata"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Cook Islands",
+      "image": "https://flagcdn.com/w160/ck.png"
+    },
+    "anthem": "Te Atua Mou E"
+  },
+  "ABW": {
+    "bird": {
+      "name": "Aruban Burrowing Owl (Shoco)"
+    },
+    "animal": {
+      "name": "Aruban Whiptail Lizard"
+    },
+    "flower": {
+      "name": "Wanglo"
+    },
+    "food": {
+      "name": "Keshi Yena"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Aruba",
+      "image": "https://flagcdn.com/w160/aw.png"
+    },
+    "anthem": "Aruba Dushi Tera"
+  },
+  "CUW": {
+    "bird": {
+      "name": "Tropical Mockingbird"
+    },
+    "animal": {
+      "name": "Curaçao White-tailed Deer"
+    },
+    "flower": {
+      "name": "Kibrahacha"
+    },
+    "food": {
+      "name": "Stoba & Keshi Yena"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Curaçao",
+      "image": "https://flagcdn.com/w160/cw.png"
+    },
+    "anthem": "Himno di Kòrsou"
+  },
+  "SAH": {
+    "bird": {
+      "name": "Desert Sparrow"
+    },
+    "animal": {
+      "name": "Fennec Fox"
+    },
+    "flower": {
+      "name": "Desert Rose"
+    },
+    "food": {
+      "name": "Couscous & Mint Tea"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Western Sahara",
+      "image": "https://flagcdn.com/w160/eh.png"
+    },
+    "anthem": "Yā Banī al-Ṣaḥrāʾ"
+  },
+  "KOS": {
+    "bird": {
+      "name": "Golden Eagle"
+    },
+    "animal": {
+      "name": "Balkan Lynx"
+    },
+    "flower": {
+      "name": "Kosovo Peony"
+    },
+    "food": {
+      "name": "Flija & Qebapa"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Kosovo",
+      "image": "https://flagcdn.com/w160/xk.png"
+    },
+    "anthem": "Europe"
+  },
+  "PSX": {
+    "bird": {
+      "name": "Palestine Sunbird"
+    },
+    "animal": {
+      "name": "Mountain Gazelle"
+    },
+    "flower": {
+      "name": "Faqqoua Iris"
+    },
+    "food": {
+      "name": "Musakhan & Knafeh"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Palestine",
+      "image": "https://flagcdn.com/w160/ps.png"
+    },
+    "anthem": "Fida’i"
+  },
+  "SPM": {
+    "bird": {
+      "name": "Atlantic Puffin"
+    },
+    "animal": {
+      "name": "Harbor Seal"
+    },
+    "flower": {
+      "name": "Pitcher Plant"
+    },
+    "food": {
+      "name": "Atlantic Cod & Basque Pastries"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Saint Pierre and Miquelon",
+      "image": "https://flagcdn.com/w160/pm.png"
+    },
+    "anthem": "La Marseillaise"
+  },
+  "WLF": {
+    "bird": {
+      "name": "Blue-crowned Lorikeet"
+    },
+    "animal": {
+      "name": "Pacific Flying Fox"
+    },
+    "flower": {
+      "name": "Tiaré"
+    },
+    "food": {
+      "name": "Umu Roast Taro & Pork"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Wallis and Futuna",
+      "image": "https://flagcdn.com/w160/wf.png"
+    },
+    "anthem": "La Marseillaise"
+  },
+  "MAF": {
+    "bird": {
+      "name": "Brown Pelican"
+    },
+    "animal": {
+      "name": "Caribbean Spiny Lobster"
+    },
+    "flower": {
+      "name": "Flamboyant Tree"
+    },
+    "food": {
+      "name": "Johnny Cakes & Creole Fish"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Saint Martin",
+      "image": "https://flagcdn.com/w160/mf.png"
+    },
+    "anthem": "La Marseillaise"
+  },
+  "BLM": {
+    "bird": {
+      "name": "Magnificent Frigatebird"
+    },
+    "animal": {
+      "name": "Hawksbill Turtle"
+    },
+    "flower": {
+      "name": "Frangipani"
+    },
+    "food": {
+      "name": "Accras de Morue"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Saint Barthélemy",
+      "image": "https://flagcdn.com/w160/bl.png"
+    },
+    "anthem": "La Marseillaise"
+  },
+  "PYF": {
+    "bird": {
+      "name": "Tahiti Monarch"
+    },
+    "animal": {
+      "name": "Humpback Whale"
+    },
+    "flower": {
+      "name": "Tiaré Tahiti"
+    },
+    "food": {
+      "name": "Poisson Cru (Ota Ika)"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of French Polynesia",
+      "image": "https://flagcdn.com/w160/pf.png"
+    },
+    "anthem": "Ia Ora ’O Tahiti Nui"
+  },
+  "NCL": {
+    "bird": {
+      "name": "Kagu"
+    },
+    "animal": {
+      "name": "Dugong"
+    },
+    "flower": {
+      "name": "Niaouli Blossom"
+    },
+    "food": {
+      "name": "Bougna"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of New Caledonia",
+      "image": "https://flagcdn.com/w160/nc.png"
+    },
+    "anthem": "Soyons unis, devenons frères"
+  },
+  "ATF": {
+    "bird": {
+      "name": "Wandering Albatross"
+    },
+    "animal": {
+      "name": "Southern Elephant Seal"
+    },
+    "flower": {
+      "name": "Kerguelen Cabbage"
+    },
+    "food": {
+      "name": "Scientific Base Provisions"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of French Southern and Antarctic Lands",
+      "image": "https://flagcdn.com/w160/tf.png"
+    },
+    "anthem": "La Marseillaise"
+  },
+  "ALD": {
+    "bird": {
+      "name": "Common Gull"
+    },
+    "animal": {
+      "name": "Roe Deer"
+    },
+    "flower": {
+      "name": "Cowslip"
+    },
+    "food": {
+      "name": "Åland Pancake (Ålandspannkaka)"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Åland Islands",
+      "image": "https://flagcdn.com/w160/ax.png"
+    },
+    "anthem": "Ålänningens sång"
+  },
+  "GRL": {
+    "bird": {
+      "name": "White-tailed Eagle"
+    },
+    "animal": {
+      "name": "Polar Bear"
+    },
+    "flower": {
+      "name": "Niviarsiaq (Broadleaf Fireweed)"
+    },
+    "food": {
+      "name": "Suaasat"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Greenland",
+      "image": "https://flagcdn.com/w160/gl.png"
+    },
+    "anthem": "Nunarput, utoqqarsuanngoravit"
+  },
+  "FRO": {
+    "bird": {
+      "name": "Eurasian Oystercatcher (Tjaldur)"
+    },
+    "animal": {
+      "name": "Faroe Sheep"
+    },
+    "flower": {
+      "name": "Marsh Marigold"
+    },
+    "food": {
+      "name": "Ræst Fermented Lamb"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Faroe Islands",
+      "image": "https://flagcdn.com/w160/fo.png"
+    },
+    "anthem": "Tú alfagra land mítt"
+  },
+  "CYN": {
+    "bird": {
+      "name": "Cyprus Wheatear"
+    },
+    "animal": {
+      "name": "Cyprus Mouflon"
+    },
+    "flower": {
+      "name": "Cyprus Cyclamen"
+    },
+    "food": {
+      "name": "Hellim (Halloumi) & Şeftali Kebab"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Northern Cyprus",
+      "image": "https://flagcdn.com/w160/cy.png"
+    },
+    "anthem": "İstiklal Marşı"
+  },
+  "MAC": {
+    "bird": {
+      "name": "Black-faced Spoonbill"
+    },
+    "animal": {
+      "name": "Giant Panda"
+    },
+    "flower": {
+      "name": "Sacred Lotus"
+    },
+    "food": {
+      "name": "Macanese Egg Tart (Pastel de Nata)"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Macao",
+      "image": "https://flagcdn.com/w160/mo.png"
+    },
+    "anthem": "March of the Volunteers"
+  },
+  "HKG": {
+    "bird": {
+      "name": "Black Kite"
+    },
+    "animal": {
+      "name": "Chinese White Dolphin"
+    },
+    "flower": {
+      "name": "Hong Kong Orchid Tree (Bauhinia)"
+    },
+    "food": {
+      "name": "Dim Sum & Roast Goose"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Hong Kong",
+      "image": "https://flagcdn.com/w160/hk.png"
+    },
+    "anthem": "March of the Volunteers"
+  },
+  "IOA": {
+    "bird": {
+      "name": "Abbott’s Booby"
+    },
+    "animal": {
+      "name": "Christmas Island Red Crab"
+    },
+    "flower": {
+      "name": "Golden Bosun Orchid"
+    },
+    "food": {
+      "name": "Malay Satay & Tropical Seafood"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Australian Indian Ocean Territories",
+      "image": "https://flagcdn.com/w160/cx.png"
+    },
+    "anthem": "Advance Australia Fair"
+  },
+  "HMD": {
+    "bird": {
+      "name": "Macaroni Penguin"
+    },
+    "animal": {
+      "name": "Antarctic Fur Seal"
+    },
+    "flower": {
+      "name": "Azorella Cushion Plant"
+    },
+    "food": {
+      "name": "Uninhabited Reserve"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Heard Island and McDonald Islands",
+      "image": "https://flagcdn.com/w160/hm.png"
+    },
+    "anthem": "Advance Australia Fair"
+  },
+  "NFK": {
+    "bird": {
+      "name": "Norfolk Island Green Parrot"
+    },
+    "animal": {
+      "name": "Lord Howe Gecko"
+    },
+    "flower": {
+      "name": "Norfolk Island Pine Cone"
+    },
+    "food": {
+      "name": "Pilhi & Mudda (Banana Dumplings)"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Norfolk Island",
+      "image": "https://flagcdn.com/w160/nf.png"
+    },
+    "anthem": "Come Ye Blessed"
+  },
+  "ATC": {
+    "bird": {
+      "name": "Sooty Tern"
+    },
+    "animal": {
+      "name": "Olive Sea Snake"
+    },
+    "flower": {
+      "name": "Beach Spinifex"
+    },
+    "food": {
+      "name": "Uninhabited Marine Sanctuary"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Ashmore and Cartier Islands",
+      "image": "https://flagcdn.com/w160/au.png"
+    },
+    "anthem": "Advance Australia Fair"
+  },
+  "KAS": {
+    "bird": {
+      "name": "Himalayan Monal"
+    },
+    "animal": {
+      "name": "Snow Leopard"
+    },
+    "flower": {
+      "name": "Himalayan Blue Poppy"
+    },
+    "food": {
+      "name": "Ladakhi Thukpa & Butter Tea"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Siachen Glacier",
+      "image": "https://flagcdn.com/w160/in.png"
+    },
+    "anthem": "Jana Gana Mana"
+  },
+  "ATA": {
+    "bird": {
+      "name": "Emperor Penguin"
+    },
+    "animal": {
+      "name": "Weddell Seal"
+    },
+    "flower": {
+      "name": "Antarctic Hair Grass"
+    },
+    "food": {
+      "name": "Expedition Rations"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Antarctica",
+      "image": "https://flagcdn.com/w160/aq.png"
+    },
+    "anthem": "Antarctic Treaty Charter"
+  },
+  "SXM": {
+    "bird": {
+      "name": "Brown Pelican"
+    },
+    "animal": {
+      "name": "Green Iguana"
+    },
+    "flower": {
+      "name": "Yellow Sage"
+    },
+    "food": {
+      "name": "Conch and Dumplings"
+    },
+    "emblem": {
+      "name": "Flag & Emblem of Sint Maarten",
+      "image": "https://flagcdn.com/w160/sx.png"
+    },
+    "anthem": "O Sweet Saint Martin’s Land"
+  }
+}
